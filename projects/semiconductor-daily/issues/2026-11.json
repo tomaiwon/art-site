@@ -2,6 +2,30 @@
  "month": "2026-11",
  "issues": [
   {
+   "serial": 299,
+   "date": "2026-11-30",
+   "label": "1130 英伟达部署芯片追踪技术并新设安全高管",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "英伟达部署芯片追踪技术并新设安全高管"
+   ],
+   "pages": [
+    "issues/299/1.webp",
+    "issues/299/2.webp",
+    "issues/299/3.webp",
+    "issues/299/4.webp",
+    "issues/299/5.webp"
+   ],
+   "pagesEn": [
+    "issues/299/en/1.webp",
+    "issues/299/en/2.webp",
+    "issues/299/en/3.webp",
+    "issues/299/en/4.webp",
+    "issues/299/en/5.webp"
+   ]
+  },
+  {
    "serial": 298,
    "date": "2026-11-30",
    "label": "1130 友达197亿元售华亚厂予矽品",
