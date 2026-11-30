@@ -2,6 +2,30 @@
  "month": "2026-11",
  "issues": [
   {
+   "serial": 298,
+   "date": "2026-11-30",
+   "label": "1130 友达197亿元售华亚厂予矽品",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "友达197亿元售华亚厂予矽品"
+   ],
+   "pages": [
+    "issues/298/1.webp",
+    "issues/298/2.webp",
+    "issues/298/3.webp",
+    "issues/298/4.webp",
+    "issues/298/5.webp"
+   ],
+   "pagesEn": [
+    "issues/298/en/1.webp",
+    "issues/298/en/2.webp",
+    "issues/298/en/3.webp",
+    "issues/298/en/4.webp",
+    "issues/298/en/5.webp"
+   ]
+  },
+  {
    "serial": 297,
    "date": "2026-11-29",
    "label": "1129 英伟达990亿美元投资建AI永动机",
@@ -34,20 +58,8 @@
    "titles": [
     "数千枚英伟达B300涌入转售市场"
    ],
-   "pages": [
-    "issues/296/1.webp",
-    "issues/296/2.webp",
-    "issues/296/3.webp",
-    "issues/296/4.webp",
-    "issues/296/5.webp"
-   ],
-   "pagesEn": [
-    "issues/296/en/1.webp",
-    "issues/296/en/2.webp",
-    "issues/296/en/3.webp",
-    "issues/296/en/4.webp",
-    "issues/296/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 295,
@@ -58,20 +70,8 @@
    "titles": [
     "芯片短缺客户向三星SK海力士预付货款"
    ],
-   "pages": [
-    "issues/295/1.webp",
-    "issues/295/2.webp",
-    "issues/295/3.webp",
-    "issues/295/4.webp",
-    "issues/295/5.webp"
-   ],
-   "pagesEn": [
-    "issues/295/en/1.webp",
-    "issues/295/en/2.webp",
-    "issues/295/en/3.webp",
-    "issues/295/en/4.webp",
-    "issues/295/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 294,
