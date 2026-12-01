@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 304,
+   "date": "2026-12-01",
+   "label": "1201 NGK投超2000亿日元扩产半导体部件",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "NGK投超2000亿日元扩产半导体部件"
+   ],
+   "pages": [
+    "issues/304/1.webp",
+    "issues/304/2.webp",
+    "issues/304/3.webp",
+    "issues/304/4.webp",
+    "issues/304/5.webp"
+   ],
+   "pagesEn": [
+    "issues/304/en/1.webp",
+    "issues/304/en/2.webp",
+    "issues/304/en/3.webp",
+    "issues/304/en/4.webp",
+    "issues/304/en/5.webp"
+   ]
+  },
+  {
    "serial": 303,
    "date": "2026-12-01",
    "label": "1201 通用NAND合约价23个月来首跌",
