@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 301,
+   "date": "2026-12-01",
+   "label": "1201 三星内存投资增近三倍产量仅增1.5倍",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "三星内存投资增近三倍产量仅增1.5倍"
+   ],
+   "pages": [
+    "issues/301/1.webp",
+    "issues/301/2.webp",
+    "issues/301/3.webp",
+    "issues/301/4.webp",
+    "issues/301/5.webp"
+   ],
+   "pagesEn": [
+    "issues/301/en/1.webp",
+    "issues/301/en/2.webp",
+    "issues/301/en/3.webp",
+    "issues/301/en/4.webp",
+    "issues/301/en/5.webp"
+   ]
+  },
+  {
    "serial": 300,
    "date": "2026-12-01",
    "label": "1201 揖斐电投1715亿日元扩产IC载板",
