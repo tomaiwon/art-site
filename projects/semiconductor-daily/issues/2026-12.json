@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 302,
+   "date": "2026-12-01",
+   "label": "1201 部分NAND晶圆现货价累计跌超30%",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "部分NAND晶圆现货价累计跌超30%"
+   ],
+   "pages": [
+    "issues/302/1.webp",
+    "issues/302/2.webp",
+    "issues/302/3.webp",
+    "issues/302/4.webp",
+    "issues/302/5.webp"
+   ],
+   "pagesEn": [
+    "issues/302/en/1.webp",
+    "issues/302/en/2.webp",
+    "issues/302/en/3.webp",
+    "issues/302/en/4.webp",
+    "issues/302/en/5.webp"
+   ]
+  },
+  {
    "serial": 301,
    "date": "2026-12-01",
    "label": "1201 三星内存投资增近三倍产量仅增1.5倍",
