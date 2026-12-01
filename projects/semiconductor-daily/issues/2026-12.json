@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 305,
+   "date": "2026-12-02",
+   "label": "1202 英伟达携台积电美光在美扩产",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "英伟达携台积电美光在美扩产"
+   ],
+   "pages": [
+    "issues/305/1.webp",
+    "issues/305/2.webp",
+    "issues/305/3.webp",
+    "issues/305/4.webp",
+    "issues/305/5.webp"
+   ],
+   "pagesEn": [
+    "issues/305/en/1.webp",
+    "issues/305/en/2.webp",
+    "issues/305/en/3.webp",
+    "issues/305/en/4.webp",
+    "issues/305/en/5.webp"
+   ]
+  },
+  {
    "serial": 304,
    "date": "2026-12-01",
    "label": "1201 NGK投超2000亿日元扩产半导体部件",
