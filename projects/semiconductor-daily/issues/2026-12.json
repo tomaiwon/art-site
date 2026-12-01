@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 306,
+   "date": "2026-12-02",
+   "label": "1202 亚马逊发布开放权重模型与推理芯片",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "亚马逊发布开放权重模型与推理芯片"
+   ],
+   "pages": [
+    "issues/306/1.webp",
+    "issues/306/2.webp",
+    "issues/306/3.webp",
+    "issues/306/4.webp",
+    "issues/306/5.webp"
+   ],
+   "pagesEn": [
+    "issues/306/en/1.webp",
+    "issues/306/en/2.webp",
+    "issues/306/en/3.webp",
+    "issues/306/en/4.webp",
+    "issues/306/en/5.webp"
+   ]
+  },
+  {
    "serial": 305,
    "date": "2026-12-02",
    "label": "1202 英伟达携台积电美光在美扩产",
