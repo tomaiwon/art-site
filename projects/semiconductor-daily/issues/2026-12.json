@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 307,
+   "date": "2026-12-02",
+   "label": "1202 AWS再部署200万块英伟达GPU",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "AWS再部署200万块英伟达GPU"
+   ],
+   "pages": [
+    "issues/307/1.webp",
+    "issues/307/2.webp",
+    "issues/307/3.webp",
+    "issues/307/4.webp",
+    "issues/307/5.webp"
+   ],
+   "pagesEn": [
+    "issues/307/en/1.webp",
+    "issues/307/en/2.webp",
+    "issues/307/en/3.webp",
+    "issues/307/en/4.webp",
+    "issues/307/en/5.webp"
+   ]
+  },
+  {
    "serial": 306,
    "date": "2026-12-02",
    "label": "1202 亚马逊发布开放权重模型与推理芯片",
