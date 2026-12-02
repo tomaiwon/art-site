@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 308,
+   "date": "2026-12-02",
+   "label": "1202 华为昇腾950智算集群海外商用",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "华为昇腾950智算集群海外商用"
+   ],
+   "pages": [
+    "issues/308/1.webp",
+    "issues/308/2.webp",
+    "issues/308/3.webp",
+    "issues/308/4.webp",
+    "issues/308/5.webp"
+   ],
+   "pagesEn": [
+    "issues/308/en/1.webp",
+    "issues/308/en/2.webp",
+    "issues/308/en/3.webp",
+    "issues/308/en/4.webp",
+    "issues/308/en/5.webp"
+   ]
+  },
+  {
    "serial": 307,
    "date": "2026-12-02",
    "label": "1202 AWS再部署200万块英伟达GPU",
