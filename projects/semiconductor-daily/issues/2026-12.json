@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 311,
+   "date": "2026-12-02",
+   "label": "1202 三星光掩模采购价明年1月涨超10%",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "三星光掩模采购价明年1月涨超10%"
+   ],
+   "pages": [
+    "issues/311/1.webp",
+    "issues/311/2.webp",
+    "issues/311/3.webp",
+    "issues/311/4.webp",
+    "issues/311/5.webp"
+   ],
+   "pagesEn": [
+    "issues/311/en/1.webp",
+    "issues/311/en/2.webp",
+    "issues/311/en/3.webp",
+    "issues/311/en/4.webp",
+    "issues/311/en/5.webp"
+   ]
+  },
+  {
    "serial": 310,
    "date": "2026-12-02",
    "label": "1202 美光确认接近退出移动NAND市场",
