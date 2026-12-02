@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 310,
+   "date": "2026-12-02",
+   "label": "1202 美光确认接近退出移动NAND市场",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "美光确认接近退出移动NAND市场"
+   ],
+   "pages": [
+    "issues/310/1.webp",
+    "issues/310/2.webp",
+    "issues/310/3.webp",
+    "issues/310/4.webp",
+    "issues/310/5.webp"
+   ],
+   "pagesEn": [
+    "issues/310/en/1.webp",
+    "issues/310/en/2.webp",
+    "issues/310/en/3.webp",
+    "issues/310/en/4.webp",
+    "issues/310/en/5.webp"
+   ]
+  },
+  {
    "serial": 309,
    "date": "2026-12-02",
    "label": "1202 英伟达与Cerebras合推分工推理",
