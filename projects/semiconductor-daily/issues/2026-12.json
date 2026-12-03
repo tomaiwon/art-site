@@ -2,6 +2,23 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 312,
+   "date": "2026-12-03",
+   "label": "1203 英伟达锁定五年封装基板产能",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "英伟达锁定五年封装基板产能"
+   ],
+   "pages": [
+    "issues/312/1.webp",
+    "issues/312/2.webp",
+    "issues/312/3.webp",
+    "issues/312/4.webp",
+    "issues/312/5.webp"
+   ]
+  },
+  {
    "serial": 311,
    "date": "2026-12-02",
    "label": "1202 三星光掩模采购价明年1月涨超10%",
