@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 315,
+   "date": "2026-12-03",
+   "label": "1203 SK海力士等长期协议锁定NAND产能",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "SK海力士等长期协议锁定NAND产能"
+   ],
+   "pages": [
+    "issues/315/1.webp",
+    "issues/315/2.webp",
+    "issues/315/3.webp",
+    "issues/315/4.webp",
+    "issues/315/5.webp"
+   ],
+   "pagesEn": [
+    "issues/315/en/1.webp",
+    "issues/315/en/2.webp",
+    "issues/315/en/3.webp",
+    "issues/315/en/4.webp",
+    "issues/315/en/5.webp"
+   ]
+  },
+  {
    "serial": 314,
    "date": "2026-12-03",
    "label": "1203 Meta拟租谷歌TPU算力",
