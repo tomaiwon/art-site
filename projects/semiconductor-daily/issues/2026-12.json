@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 314,
+   "date": "2026-12-03",
+   "label": "1203 Meta拟租谷歌TPU算力",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "Meta拟租谷歌TPU算力"
+   ],
+   "pages": [
+    "issues/314/1.webp",
+    "issues/314/2.webp",
+    "issues/314/3.webp",
+    "issues/314/4.webp",
+    "issues/314/5.webp"
+   ],
+   "pagesEn": [
+    "issues/314/en/1.webp",
+    "issues/314/en/2.webp",
+    "issues/314/en/3.webp",
+    "issues/314/en/4.webp",
+    "issues/314/en/5.webp"
+   ]
+  },
+  {
    "serial": 313,
    "date": "2026-12-03",
    "label": "1203 特斯拉因内存带宽取消AI4.5芯片",
