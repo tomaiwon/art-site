@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 316,
+   "date": "2026-12-03",
+   "label": "1203 Rapidus部分尖端芯片量产延至2028财年后",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "Rapidus部分尖端芯片量产延至2028财年后"
+   ],
+   "pages": [
+    "issues/316/1.webp",
+    "issues/316/2.webp",
+    "issues/316/3.webp",
+    "issues/316/4.webp",
+    "issues/316/5.webp"
+   ],
+   "pagesEn": [
+    "issues/316/en/1.webp",
+    "issues/316/en/2.webp",
+    "issues/316/en/3.webp",
+    "issues/316/en/4.webp",
+    "issues/316/en/5.webp"
+   ]
+  },
+  {
    "serial": 315,
    "date": "2026-12-03",
    "label": "1203 SK海力士等长期协议锁定NAND产能",
