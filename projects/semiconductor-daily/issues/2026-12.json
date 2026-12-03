@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 313,
+   "date": "2026-12-03",
+   "label": "1203 特斯拉因内存带宽取消AI4.5芯片",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "特斯拉因内存带宽取消AI4.5芯片"
+   ],
+   "pages": [
+    "issues/313/1.webp",
+    "issues/313/2.webp",
+    "issues/313/3.webp",
+    "issues/313/4.webp",
+    "issues/313/5.webp"
+   ],
+   "pagesEn": [
+    "issues/313/en/1.webp",
+    "issues/313/en/2.webp",
+    "issues/313/en/3.webp",
+    "issues/313/en/4.webp",
+    "issues/313/en/5.webp"
+   ]
+  },
+  {
    "serial": 312,
    "date": "2026-12-03",
    "label": "1203 英伟达锁定五年封装基板产能",
