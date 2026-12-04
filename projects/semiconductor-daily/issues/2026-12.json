@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 318,
+   "date": "2026-12-05",
+   "label": "1205 英特尔完成三大HBM认证量产9倍封装",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "英特尔完成三大HBM认证量产9倍封装"
+   ],
+   "pages": [
+    "issues/318/1.webp",
+    "issues/318/2.webp",
+    "issues/318/3.webp",
+    "issues/318/4.webp",
+    "issues/318/5.webp"
+   ],
+   "pagesEn": [
+    "issues/318/en/1.webp",
+    "issues/318/en/2.webp",
+    "issues/318/en/3.webp",
+    "issues/318/en/4.webp",
+    "issues/318/en/5.webp"
+   ]
+  },
+  {
    "serial": 317,
    "date": "2026-12-04",
    "label": "1204 SK海力士放弃450亿美元NAND厂",
@@ -147,20 +171,8 @@
    "titles": [
     "三星光掩模采购价明年1月涨超10%"
    ],
-   "pages": [
-    "issues/311/1.webp",
-    "issues/311/2.webp",
-    "issues/311/3.webp",
-    "issues/311/4.webp",
-    "issues/311/5.webp"
-   ],
-   "pagesEn": [
-    "issues/311/en/1.webp",
-    "issues/311/en/2.webp",
-    "issues/311/en/3.webp",
-    "issues/311/en/4.webp",
-    "issues/311/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 310,
@@ -171,20 +183,8 @@
    "titles": [
     "美光确认接近退出移动NAND市场"
    ],
-   "pages": [
-    "issues/310/1.webp",
-    "issues/310/2.webp",
-    "issues/310/3.webp",
-    "issues/310/4.webp",
-    "issues/310/5.webp"
-   ],
-   "pagesEn": [
-    "issues/310/en/1.webp",
-    "issues/310/en/2.webp",
-    "issues/310/en/3.webp",
-    "issues/310/en/4.webp",
-    "issues/310/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 309,
@@ -195,20 +195,8 @@
    "titles": [
     "英伟达与Cerebras合推分工推理"
    ],
-   "pages": [
-    "issues/309/1.webp",
-    "issues/309/2.webp",
-    "issues/309/3.webp",
-    "issues/309/4.webp",
-    "issues/309/5.webp"
-   ],
-   "pagesEn": [
-    "issues/309/en/1.webp",
-    "issues/309/en/2.webp",
-    "issues/309/en/3.webp",
-    "issues/309/en/4.webp",
-    "issues/309/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 308,
@@ -219,20 +207,8 @@
    "titles": [
     "华为昇腾950智算集群海外商用"
    ],
-   "pages": [
-    "issues/308/1.webp",
-    "issues/308/2.webp",
-    "issues/308/3.webp",
-    "issues/308/4.webp",
-    "issues/308/5.webp"
-   ],
-   "pagesEn": [
-    "issues/308/en/1.webp",
-    "issues/308/en/2.webp",
-    "issues/308/en/3.webp",
-    "issues/308/en/4.webp",
-    "issues/308/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 307,
@@ -243,20 +219,8 @@
    "titles": [
     "AWS再部署200万块英伟达GPU"
    ],
-   "pages": [
-    "issues/307/1.webp",
-    "issues/307/2.webp",
-    "issues/307/3.webp",
-    "issues/307/4.webp",
-    "issues/307/5.webp"
-   ],
-   "pagesEn": [
-    "issues/307/en/1.webp",
-    "issues/307/en/2.webp",
-    "issues/307/en/3.webp",
-    "issues/307/en/4.webp",
-    "issues/307/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 306,
@@ -267,20 +231,8 @@
    "titles": [
     "亚马逊发布开放权重模型与推理芯片"
    ],
-   "pages": [
-    "issues/306/1.webp",
-    "issues/306/2.webp",
-    "issues/306/3.webp",
-    "issues/306/4.webp",
-    "issues/306/5.webp"
-   ],
-   "pagesEn": [
-    "issues/306/en/1.webp",
-    "issues/306/en/2.webp",
-    "issues/306/en/3.webp",
-    "issues/306/en/4.webp",
-    "issues/306/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 305,
@@ -291,20 +243,8 @@
    "titles": [
     "英伟达携台积电美光在美扩产"
    ],
-   "pages": [
-    "issues/305/1.webp",
-    "issues/305/2.webp",
-    "issues/305/3.webp",
-    "issues/305/4.webp",
-    "issues/305/5.webp"
-   ],
-   "pagesEn": [
-    "issues/305/en/1.webp",
-    "issues/305/en/2.webp",
-    "issues/305/en/3.webp",
-    "issues/305/en/4.webp",
-    "issues/305/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 304,
