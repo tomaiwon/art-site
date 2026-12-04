@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 317,
+   "date": "2026-12-04",
+   "label": "1204 SK海力士放弃450亿美元NAND厂",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "SK海力士放弃450亿美元NAND厂"
+   ],
+   "pages": [
+    "issues/317/1.webp",
+    "issues/317/2.webp",
+    "issues/317/3.webp",
+    "issues/317/4.webp",
+    "issues/317/5.webp"
+   ],
+   "pagesEn": [
+    "issues/317/en/1.webp",
+    "issues/317/en/2.webp",
+    "issues/317/en/3.webp",
+    "issues/317/en/4.webp",
+    "issues/317/en/5.webp"
+   ]
+  },
+  {
    "serial": 316,
    "date": "2026-12-03",
    "label": "1203 Rapidus部分尖端芯片量产延至2028财年后",
@@ -291,20 +315,8 @@
    "titles": [
     "NGK投超2000亿日元扩产半导体部件"
    ],
-   "pages": [
-    "issues/304/1.webp",
-    "issues/304/2.webp",
-    "issues/304/3.webp",
-    "issues/304/4.webp",
-    "issues/304/5.webp"
-   ],
-   "pagesEn": [
-    "issues/304/en/1.webp",
-    "issues/304/en/2.webp",
-    "issues/304/en/3.webp",
-    "issues/304/en/4.webp",
-    "issues/304/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 303,
@@ -315,20 +327,8 @@
    "titles": [
     "通用NAND合约价23个月来首跌"
    ],
-   "pages": [
-    "issues/303/1.webp",
-    "issues/303/2.webp",
-    "issues/303/3.webp",
-    "issues/303/4.webp",
-    "issues/303/5.webp"
-   ],
-   "pagesEn": [
-    "issues/303/en/1.webp",
-    "issues/303/en/2.webp",
-    "issues/303/en/3.webp",
-    "issues/303/en/4.webp",
-    "issues/303/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 302,
@@ -339,20 +339,8 @@
    "titles": [
     "部分NAND晶圆现货价累计跌超30%"
    ],
-   "pages": [
-    "issues/302/1.webp",
-    "issues/302/2.webp",
-    "issues/302/3.webp",
-    "issues/302/4.webp",
-    "issues/302/5.webp"
-   ],
-   "pagesEn": [
-    "issues/302/en/1.webp",
-    "issues/302/en/2.webp",
-    "issues/302/en/3.webp",
-    "issues/302/en/4.webp",
-    "issues/302/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 301,
@@ -363,20 +351,8 @@
    "titles": [
     "三星内存投资增近三倍产量仅增1.5倍"
    ],
-   "pages": [
-    "issues/301/1.webp",
-    "issues/301/2.webp",
-    "issues/301/3.webp",
-    "issues/301/4.webp",
-    "issues/301/5.webp"
-   ],
-   "pagesEn": [
-    "issues/301/en/1.webp",
-    "issues/301/en/2.webp",
-    "issues/301/en/3.webp",
-    "issues/301/en/4.webp",
-    "issues/301/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 300,
@@ -387,20 +363,8 @@
    "titles": [
     "揖斐电投1715亿日元扩产IC载板"
    ],
-   "pages": [
-    "issues/300/1.webp",
-    "issues/300/2.webp",
-    "issues/300/3.webp",
-    "issues/300/4.webp",
-    "issues/300/5.webp"
-   ],
-   "pagesEn": [
-    "issues/300/en/1.webp",
-    "issues/300/en/2.webp",
-    "issues/300/en/3.webp",
-    "issues/300/en/4.webp",
-    "issues/300/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   }
  ]
 }
