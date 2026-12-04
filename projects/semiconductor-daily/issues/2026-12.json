@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 319,
+   "date": "2026-12-05",
+   "label": "1205 长电科技发布XDIPE光电封装平台",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "长电科技发布XDIPE光电封装平台"
+   ],
+   "pages": [
+    "issues/319/1.webp",
+    "issues/319/2.webp",
+    "issues/319/3.webp",
+    "issues/319/4.webp",
+    "issues/319/5.webp"
+   ],
+   "pagesEn": [
+    "issues/319/en/1.webp",
+    "issues/319/en/2.webp",
+    "issues/319/en/3.webp",
+    "issues/319/en/4.webp",
+    "issues/319/en/5.webp"
+   ]
+  },
+  {
    "serial": 318,
    "date": "2026-12-05",
    "label": "1205 英特尔完成三大HBM认证量产9倍封装",
