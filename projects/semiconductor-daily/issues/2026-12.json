@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 320,
+   "date": "2026-12-05",
+   "label": "1205 长鑫长江存储2027年扩产抢单",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "长鑫长江存储2027年扩产抢单"
+   ],
+   "pages": [
+    "issues/320/1.webp",
+    "issues/320/2.webp",
+    "issues/320/3.webp",
+    "issues/320/4.webp",
+    "issues/320/5.webp"
+   ],
+   "pagesEn": [
+    "issues/320/en/1.webp",
+    "issues/320/en/2.webp",
+    "issues/320/en/3.webp",
+    "issues/320/en/4.webp",
+    "issues/320/en/5.webp"
+   ]
+  },
+  {
    "serial": 319,
    "date": "2026-12-05",
    "label": "1205 长电科技发布XDIPE光电封装平台",
