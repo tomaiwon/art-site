@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 326,
+   "date": "2026-12-07",
+   "label": "1207 三星DRAM四季度报价再涨约20%",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "三星DRAM四季度报价再涨约20%"
+   ],
+   "pages": [
+    "issues/326/1.webp",
+    "issues/326/2.webp",
+    "issues/326/3.webp",
+    "issues/326/4.webp",
+    "issues/326/5.webp"
+   ],
+   "pagesEn": [
+    "issues/326/en/1.webp",
+    "issues/326/en/2.webp",
+    "issues/326/en/3.webp",
+    "issues/326/en/4.webp",
+    "issues/326/en/5.webp"
+   ]
+  },
+  {
    "serial": 325,
    "date": "2026-12-07",
    "label": "1207 三星SK海力士年内二次上调存储基板价",
