@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 323,
+   "date": "2026-12-07",
+   "label": "1207 摩尔线程交付2万卡GPU智算集群",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "摩尔线程交付2万卡GPU智算集群"
+   ],
+   "pages": [
+    "issues/323/1.webp",
+    "issues/323/2.webp",
+    "issues/323/3.webp",
+    "issues/323/4.webp",
+    "issues/323/5.webp"
+   ],
+   "pagesEn": [
+    "issues/323/en/1.webp",
+    "issues/323/en/2.webp",
+    "issues/323/en/3.webp",
+    "issues/323/en/4.webp",
+    "issues/323/en/5.webp"
+   ]
+  },
+  {
    "serial": 322,
    "date": "2026-12-07",
    "label": "1207 英伟达加强审查台湾服务器出货",
