@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 325,
+   "date": "2026-12-07",
+   "label": "1207 三星SK海力士年内二次上调存储基板价",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "三星SK海力士年内二次上调存储基板价"
+   ],
+   "pages": [
+    "issues/325/1.webp",
+    "issues/325/2.webp",
+    "issues/325/3.webp",
+    "issues/325/4.webp",
+    "issues/325/5.webp"
+   ],
+   "pagesEn": [
+    "issues/325/en/1.webp",
+    "issues/325/en/2.webp",
+    "issues/325/en/3.webp",
+    "issues/325/en/4.webp",
+    "issues/325/en/5.webp"
+   ]
+  },
+  {
    "serial": 324,
    "date": "2026-12-07",
    "label": "1207 SK海力士停产24GB移动DRAM",
