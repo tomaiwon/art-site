@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 324,
+   "date": "2026-12-07",
+   "label": "1207 SK海力士停产24GB移动DRAM",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "SK海力士停产24GB移动DRAM"
+   ],
+   "pages": [
+    "issues/324/1.webp",
+    "issues/324/2.webp",
+    "issues/324/3.webp",
+    "issues/324/4.webp",
+    "issues/324/5.webp"
+   ],
+   "pagesEn": [
+    "issues/324/en/1.webp",
+    "issues/324/en/2.webp",
+    "issues/324/en/3.webp",
+    "issues/324/en/4.webp",
+    "issues/324/en/5.webp"
+   ]
+  },
+  {
    "serial": 323,
    "date": "2026-12-07",
    "label": "1207 摩尔线程交付2万卡GPU智算集群",
