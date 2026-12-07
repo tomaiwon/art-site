@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 322,
+   "date": "2026-12-07",
+   "label": "1207 英伟达加强审查台湾服务器出货",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "英伟达加强审查台湾服务器出货"
+   ],
+   "pages": [
+    "issues/322/1.webp",
+    "issues/322/2.webp",
+    "issues/322/3.webp",
+    "issues/322/4.webp",
+    "issues/322/5.webp"
+   ],
+   "pagesEn": [
+    "issues/322/en/1.webp",
+    "issues/322/en/2.webp",
+    "issues/322/en/3.webp",
+    "issues/322/en/4.webp",
+    "issues/322/en/5.webp"
+   ]
+  },
+  {
    "serial": 321,
    "date": "2026-12-05",
    "label": "1205 台积电美国第五厂动土，AMD要晶圆",
@@ -106,20 +130,8 @@
    "titles": [
     "SK海力士放弃450亿美元NAND厂"
    ],
-   "pages": [
-    "issues/317/1.webp",
-    "issues/317/2.webp",
-    "issues/317/3.webp",
-    "issues/317/4.webp",
-    "issues/317/5.webp"
-   ],
-   "pagesEn": [
-    "issues/317/en/1.webp",
-    "issues/317/en/2.webp",
-    "issues/317/en/3.webp",
-    "issues/317/en/4.webp",
-    "issues/317/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 316,
@@ -130,20 +142,8 @@
    "titles": [
     "Rapidus部分尖端芯片量产延至2028财年后"
    ],
-   "pages": [
-    "issues/316/1.webp",
-    "issues/316/2.webp",
-    "issues/316/3.webp",
-    "issues/316/4.webp",
-    "issues/316/5.webp"
-   ],
-   "pagesEn": [
-    "issues/316/en/1.webp",
-    "issues/316/en/2.webp",
-    "issues/316/en/3.webp",
-    "issues/316/en/4.webp",
-    "issues/316/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 315,
@@ -154,20 +154,8 @@
    "titles": [
     "SK海力士等长期协议锁定NAND产能"
    ],
-   "pages": [
-    "issues/315/1.webp",
-    "issues/315/2.webp",
-    "issues/315/3.webp",
-    "issues/315/4.webp",
-    "issues/315/5.webp"
-   ],
-   "pagesEn": [
-    "issues/315/en/1.webp",
-    "issues/315/en/2.webp",
-    "issues/315/en/3.webp",
-    "issues/315/en/4.webp",
-    "issues/315/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 314,
@@ -178,20 +166,8 @@
    "titles": [
     "Meta拟租谷歌TPU算力"
    ],
-   "pages": [
-    "issues/314/1.webp",
-    "issues/314/2.webp",
-    "issues/314/3.webp",
-    "issues/314/4.webp",
-    "issues/314/5.webp"
-   ],
-   "pagesEn": [
-    "issues/314/en/1.webp",
-    "issues/314/en/2.webp",
-    "issues/314/en/3.webp",
-    "issues/314/en/4.webp",
-    "issues/314/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 313,
@@ -202,20 +178,8 @@
    "titles": [
     "特斯拉因内存带宽取消AI4.5芯片"
    ],
-   "pages": [
-    "issues/313/1.webp",
-    "issues/313/2.webp",
-    "issues/313/3.webp",
-    "issues/313/4.webp",
-    "issues/313/5.webp"
-   ],
-   "pagesEn": [
-    "issues/313/en/1.webp",
-    "issues/313/en/2.webp",
-    "issues/313/en/3.webp",
-    "issues/313/en/4.webp",
-    "issues/313/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 312,
@@ -226,13 +190,8 @@
    "titles": [
     "英伟达锁定五年封装基板产能"
    ],
-   "pages": [
-    "issues/312/1.webp",
-    "issues/312/2.webp",
-    "issues/312/3.webp",
-    "issues/312/4.webp",
-    "issues/312/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 311,
