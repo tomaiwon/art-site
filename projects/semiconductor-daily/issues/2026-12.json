@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 327,
+   "date": "2026-12-08",
+   "label": "1208 台积电暂停出货部分中国客户待许可",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "台积电暂停出货部分中国客户待许可"
+   ],
+   "pages": [
+    "issues/327/1.webp",
+    "issues/327/2.webp",
+    "issues/327/3.webp",
+    "issues/327/4.webp",
+    "issues/327/5.webp"
+   ],
+   "pagesEn": [
+    "issues/327/en/1.webp",
+    "issues/327/en/2.webp",
+    "issues/327/en/3.webp",
+    "issues/327/en/4.webp",
+    "issues/327/en/5.webp"
+   ]
+  },
+  {
    "serial": 326,
    "date": "2026-12-07",
    "label": "1207 三星DRAM四季度报价再涨约20%",
@@ -130,20 +154,8 @@
    "titles": [
     "台积电美国第五厂动土，AMD要晶圆"
    ],
-   "pages": [
-    "issues/321/1.webp",
-    "issues/321/2.webp",
-    "issues/321/3.webp",
-    "issues/321/4.webp",
-    "issues/321/5.webp"
-   ],
-   "pagesEn": [
-    "issues/321/en/1.webp",
-    "issues/321/en/2.webp",
-    "issues/321/en/3.webp",
-    "issues/321/en/4.webp",
-    "issues/321/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 320,
@@ -154,20 +166,8 @@
    "titles": [
     "长鑫长江存储2027年扩产抢单"
    ],
-   "pages": [
-    "issues/320/1.webp",
-    "issues/320/2.webp",
-    "issues/320/3.webp",
-    "issues/320/4.webp",
-    "issues/320/5.webp"
-   ],
-   "pagesEn": [
-    "issues/320/en/1.webp",
-    "issues/320/en/2.webp",
-    "issues/320/en/3.webp",
-    "issues/320/en/4.webp",
-    "issues/320/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 319,
@@ -178,20 +178,8 @@
    "titles": [
     "长电科技发布XDIPE光电封装平台"
    ],
-   "pages": [
-    "issues/319/1.webp",
-    "issues/319/2.webp",
-    "issues/319/3.webp",
-    "issues/319/4.webp",
-    "issues/319/5.webp"
-   ],
-   "pagesEn": [
-    "issues/319/en/1.webp",
-    "issues/319/en/2.webp",
-    "issues/319/en/3.webp",
-    "issues/319/en/4.webp",
-    "issues/319/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 318,
@@ -202,20 +190,8 @@
    "titles": [
     "英特尔完成三大HBM认证量产9倍封装"
    ],
-   "pages": [
-    "issues/318/1.webp",
-    "issues/318/2.webp",
-    "issues/318/3.webp",
-    "issues/318/4.webp",
-    "issues/318/5.webp"
-   ],
-   "pagesEn": [
-    "issues/318/en/1.webp",
-    "issues/318/en/2.webp",
-    "issues/318/en/3.webp",
-    "issues/318/en/4.webp",
-    "issues/318/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 317,
