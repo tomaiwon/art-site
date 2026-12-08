@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 328,
+   "date": "2026-12-08",
+   "label": "1208 日本拟对电池与半导体设备实施出口管制",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "日本拟对电池与半导体设备实施出口管制"
+   ],
+   "pages": [
+    "issues/328/1.webp",
+    "issues/328/2.webp",
+    "issues/328/3.webp",
+    "issues/328/4.webp",
+    "issues/328/5.webp"
+   ],
+   "pagesEn": [
+    "issues/328/en/1.webp",
+    "issues/328/en/2.webp",
+    "issues/328/en/3.webp",
+    "issues/328/en/4.webp",
+    "issues/328/en/5.webp"
+   ]
+  },
+  {
    "serial": 327,
    "date": "2026-12-08",
    "label": "1208 台积电暂停出货部分中国客户待许可",
