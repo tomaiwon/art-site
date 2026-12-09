@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 329,
+   "date": "2026-12-09",
+   "label": "1209 美半导体三法入国防法三星SK中国厂豁免",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "美半导体三法入国防法三星SK中国厂豁免"
+   ],
+   "pages": [
+    "issues/329/1.webp",
+    "issues/329/2.webp",
+    "issues/329/3.webp",
+    "issues/329/4.webp",
+    "issues/329/5.webp"
+   ],
+   "pagesEn": [
+    "issues/329/en/1.webp",
+    "issues/329/en/2.webp",
+    "issues/329/en/3.webp",
+    "issues/329/en/4.webp",
+    "issues/329/en/5.webp"
+   ]
+  },
+  {
    "serial": 328,
    "date": "2026-12-08",
    "label": "1208 日本拟对电池与半导体设备实施出口管制",
