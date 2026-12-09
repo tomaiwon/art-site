@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 331,
+   "date": "2026-12-10",
+   "label": "1210 DDR4现货连跌8周跌幅10.5%",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "DDR4现货连跌8周跌幅10.5%"
+   ],
+   "pages": [
+    "issues/331/1.webp",
+    "issues/331/2.webp",
+    "issues/331/3.webp",
+    "issues/331/4.webp",
+    "issues/331/5.webp"
+   ],
+   "pagesEn": [
+    "issues/331/en/1.webp",
+    "issues/331/en/2.webp",
+    "issues/331/en/3.webp",
+    "issues/331/en/4.webp",
+    "issues/331/en/5.webp"
+   ]
+  },
+  {
    "serial": 330,
    "date": "2026-12-09",
    "label": "1209 群联称明年企业级SSD仍供不应求",
@@ -106,20 +130,8 @@
    "titles": [
     "三星DRAM四季度报价再涨约20%"
    ],
-   "pages": [
-    "issues/326/1.webp",
-    "issues/326/2.webp",
-    "issues/326/3.webp",
-    "issues/326/4.webp",
-    "issues/326/5.webp"
-   ],
-   "pagesEn": [
-    "issues/326/en/1.webp",
-    "issues/326/en/2.webp",
-    "issues/326/en/3.webp",
-    "issues/326/en/4.webp",
-    "issues/326/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 325,
@@ -130,20 +142,8 @@
    "titles": [
     "三星SK海力士年内二次上调存储基板价"
    ],
-   "pages": [
-    "issues/325/1.webp",
-    "issues/325/2.webp",
-    "issues/325/3.webp",
-    "issues/325/4.webp",
-    "issues/325/5.webp"
-   ],
-   "pagesEn": [
-    "issues/325/en/1.webp",
-    "issues/325/en/2.webp",
-    "issues/325/en/3.webp",
-    "issues/325/en/4.webp",
-    "issues/325/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 324,
@@ -154,20 +154,8 @@
    "titles": [
     "SK海力士停产24GB移动DRAM"
    ],
-   "pages": [
-    "issues/324/1.webp",
-    "issues/324/2.webp",
-    "issues/324/3.webp",
-    "issues/324/4.webp",
-    "issues/324/5.webp"
-   ],
-   "pagesEn": [
-    "issues/324/en/1.webp",
-    "issues/324/en/2.webp",
-    "issues/324/en/3.webp",
-    "issues/324/en/4.webp",
-    "issues/324/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 323,
@@ -178,20 +166,8 @@
    "titles": [
     "摩尔线程交付2万卡GPU智算集群"
    ],
-   "pages": [
-    "issues/323/1.webp",
-    "issues/323/2.webp",
-    "issues/323/3.webp",
-    "issues/323/4.webp",
-    "issues/323/5.webp"
-   ],
-   "pagesEn": [
-    "issues/323/en/1.webp",
-    "issues/323/en/2.webp",
-    "issues/323/en/3.webp",
-    "issues/323/en/4.webp",
-    "issues/323/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 322,
@@ -202,20 +178,8 @@
    "titles": [
     "英伟达加强审查台湾服务器出货"
    ],
-   "pages": [
-    "issues/322/1.webp",
-    "issues/322/2.webp",
-    "issues/322/3.webp",
-    "issues/322/4.webp",
-    "issues/322/5.webp"
-   ],
-   "pagesEn": [
-    "issues/322/en/1.webp",
-    "issues/322/en/2.webp",
-    "issues/322/en/3.webp",
-    "issues/322/en/4.webp",
-    "issues/322/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 321,
