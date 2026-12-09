@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 330,
+   "date": "2026-12-09",
+   "label": "1209 群联称明年企业级SSD仍供不应求",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "群联称明年企业级SSD仍供不应求"
+   ],
+   "pages": [
+    "issues/330/1.webp",
+    "issues/330/2.webp",
+    "issues/330/3.webp",
+    "issues/330/4.webp",
+    "issues/330/5.webp"
+   ],
+   "pagesEn": [
+    "issues/330/en/1.webp",
+    "issues/330/en/2.webp",
+    "issues/330/en/3.webp",
+    "issues/330/en/4.webp",
+    "issues/330/en/5.webp"
+   ]
+  },
+  {
    "serial": 329,
    "date": "2026-12-09",
    "label": "1209 美半导体三法入国防法三星SK中国厂豁免",
