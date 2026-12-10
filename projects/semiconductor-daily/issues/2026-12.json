@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 333,
+   "date": "2026-12-10",
+   "label": "1210 SK海力士拟在马来西亚建存储后段厂",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "SK海力士拟在马来西亚建存储后段厂"
+   ],
+   "pages": [
+    "issues/333/1.webp",
+    "issues/333/2.webp",
+    "issues/333/3.webp",
+    "issues/333/4.webp",
+    "issues/333/5.webp"
+   ],
+   "pagesEn": [
+    "issues/333/en/1.webp",
+    "issues/333/en/2.webp",
+    "issues/333/en/3.webp",
+    "issues/333/en/4.webp",
+    "issues/333/en/5.webp"
+   ]
+  },
+  {
    "serial": 332,
    "date": "2026-12-10",
    "label": "1210 博通AI芯片收入增245%",
