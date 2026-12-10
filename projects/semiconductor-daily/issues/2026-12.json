@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 334,
+   "date": "2026-12-10",
+   "label": "1210 联发科11月营收创新高因TPU放量",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "联发科11月营收创新高因TPU放量"
+   ],
+   "pages": [
+    "issues/334/1.webp",
+    "issues/334/2.webp",
+    "issues/334/3.webp",
+    "issues/334/4.webp",
+    "issues/334/5.webp"
+   ],
+   "pagesEn": [
+    "issues/334/en/1.webp",
+    "issues/334/en/2.webp",
+    "issues/334/en/3.webp",
+    "issues/334/en/4.webp",
+    "issues/334/en/5.webp"
+   ]
+  },
+  {
    "serial": 333,
    "date": "2026-12-10",
    "label": "1210 SK海力士拟在马来西亚建存储后段厂",
