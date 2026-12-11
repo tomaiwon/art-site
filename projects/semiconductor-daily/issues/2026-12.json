@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 335,
+   "date": "2026-12-11",
+   "label": "1211 Meta首批Vera Rubin机架投产",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "Meta首批Vera Rubin机架投产"
+   ],
+   "pages": [
+    "issues/335/1.webp",
+    "issues/335/2.webp",
+    "issues/335/3.webp",
+    "issues/335/4.webp",
+    "issues/335/5.webp"
+   ],
+   "pagesEn": [
+    "issues/335/en/1.webp",
+    "issues/335/en/2.webp",
+    "issues/335/en/3.webp",
+    "issues/335/en/4.webp",
+    "issues/335/en/5.webp"
+   ]
+  },
+  {
    "serial": 334,
    "date": "2026-12-10",
    "label": "1210 联发科11月营收创新高因TPU放量",
@@ -154,20 +178,8 @@
    "titles": [
     "日本拟对电池与半导体设备实施出口管制"
    ],
-   "pages": [
-    "issues/328/1.webp",
-    "issues/328/2.webp",
-    "issues/328/3.webp",
-    "issues/328/4.webp",
-    "issues/328/5.webp"
-   ],
-   "pagesEn": [
-    "issues/328/en/1.webp",
-    "issues/328/en/2.webp",
-    "issues/328/en/3.webp",
-    "issues/328/en/4.webp",
-    "issues/328/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 327,
@@ -178,20 +190,8 @@
    "titles": [
     "台积电暂停出货部分中国客户待许可"
    ],
-   "pages": [
-    "issues/327/1.webp",
-    "issues/327/2.webp",
-    "issues/327/3.webp",
-    "issues/327/4.webp",
-    "issues/327/5.webp"
-   ],
-   "pagesEn": [
-    "issues/327/en/1.webp",
-    "issues/327/en/2.webp",
-    "issues/327/en/3.webp",
-    "issues/327/en/4.webp",
-    "issues/327/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 326,
