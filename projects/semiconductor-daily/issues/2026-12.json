@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 336,
+   "date": "2026-12-13",
+   "label": "1213 美国限制量子计算与晶背供电软件出口",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "美国限制量子计算与晶背供电软件出口"
+   ],
+   "pages": [
+    "issues/336/1.webp",
+    "issues/336/2.webp",
+    "issues/336/3.webp",
+    "issues/336/4.webp",
+    "issues/336/5.webp"
+   ],
+   "pagesEn": [
+    "issues/336/en/1.webp",
+    "issues/336/en/2.webp",
+    "issues/336/en/3.webp",
+    "issues/336/en/4.webp",
+    "issues/336/en/5.webp"
+   ]
+  },
+  {
    "serial": 335,
    "date": "2026-12-11",
    "label": "1211 Meta首批Vera Rubin机架投产",
@@ -34,20 +58,8 @@
    "titles": [
     "联发科11月营收创新高因TPU放量"
    ],
-   "pages": [
-    "issues/334/1.webp",
-    "issues/334/2.webp",
-    "issues/334/3.webp",
-    "issues/334/4.webp",
-    "issues/334/5.webp"
-   ],
-   "pagesEn": [
-    "issues/334/en/1.webp",
-    "issues/334/en/2.webp",
-    "issues/334/en/3.webp",
-    "issues/334/en/4.webp",
-    "issues/334/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 333,
@@ -58,20 +70,8 @@
    "titles": [
     "SK海力士拟在马来西亚建存储后段厂"
    ],
-   "pages": [
-    "issues/333/1.webp",
-    "issues/333/2.webp",
-    "issues/333/3.webp",
-    "issues/333/4.webp",
-    "issues/333/5.webp"
-   ],
-   "pagesEn": [
-    "issues/333/en/1.webp",
-    "issues/333/en/2.webp",
-    "issues/333/en/3.webp",
-    "issues/333/en/4.webp",
-    "issues/333/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 332,
@@ -82,20 +82,8 @@
    "titles": [
     "博通AI芯片收入增245%"
    ],
-   "pages": [
-    "issues/332/1.webp",
-    "issues/332/2.webp",
-    "issues/332/3.webp",
-    "issues/332/4.webp",
-    "issues/332/5.webp"
-   ],
-   "pagesEn": [
-    "issues/332/en/1.webp",
-    "issues/332/en/2.webp",
-    "issues/332/en/3.webp",
-    "issues/332/en/4.webp",
-    "issues/332/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 331,
@@ -106,20 +94,8 @@
    "titles": [
     "DDR4现货连跌8周跌幅10.5%"
    ],
-   "pages": [
-    "issues/331/1.webp",
-    "issues/331/2.webp",
-    "issues/331/3.webp",
-    "issues/331/4.webp",
-    "issues/331/5.webp"
-   ],
-   "pagesEn": [
-    "issues/331/en/1.webp",
-    "issues/331/en/2.webp",
-    "issues/331/en/3.webp",
-    "issues/331/en/4.webp",
-    "issues/331/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 330,
@@ -130,20 +106,8 @@
    "titles": [
     "群联称明年企业级SSD仍供不应求"
    ],
-   "pages": [
-    "issues/330/1.webp",
-    "issues/330/2.webp",
-    "issues/330/3.webp",
-    "issues/330/4.webp",
-    "issues/330/5.webp"
-   ],
-   "pagesEn": [
-    "issues/330/en/1.webp",
-    "issues/330/en/2.webp",
-    "issues/330/en/3.webp",
-    "issues/330/en/4.webp",
-    "issues/330/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 329,
@@ -154,20 +118,8 @@
    "titles": [
     "美半导体三法入国防法三星SK中国厂豁免"
    ],
-   "pages": [
-    "issues/329/1.webp",
-    "issues/329/2.webp",
-    "issues/329/3.webp",
-    "issues/329/4.webp",
-    "issues/329/5.webp"
-   ],
-   "pagesEn": [
-    "issues/329/en/1.webp",
-    "issues/329/en/2.webp",
-    "issues/329/en/3.webp",
-    "issues/329/en/4.webp",
-    "issues/329/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 328,
