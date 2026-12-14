@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 337,
+   "date": "2026-12-14",
+   "label": "1214 NAND现货价周跌20%引存储担忧",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "NAND现货价周跌20%引存储担忧"
+   ],
+   "pages": [
+    "issues/337/1.webp",
+    "issues/337/2.webp",
+    "issues/337/3.webp",
+    "issues/337/4.webp",
+    "issues/337/5.webp"
+   ],
+   "pagesEn": [
+    "issues/337/en/1.webp",
+    "issues/337/en/2.webp",
+    "issues/337/en/3.webp",
+    "issues/337/en/4.webp",
+    "issues/337/en/5.webp"
+   ]
+  },
+  {
    "serial": 336,
    "date": "2026-12-13",
    "label": "1213 美国限制量子计算与晶背供电软件出口",
@@ -34,20 +58,8 @@
    "titles": [
     "Meta首批Vera Rubin机架投产"
    ],
-   "pages": [
-    "issues/335/1.webp",
-    "issues/335/2.webp",
-    "issues/335/3.webp",
-    "issues/335/4.webp",
-    "issues/335/5.webp"
-   ],
-   "pagesEn": [
-    "issues/335/en/1.webp",
-    "issues/335/en/2.webp",
-    "issues/335/en/3.webp",
-    "issues/335/en/4.webp",
-    "issues/335/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 334,
