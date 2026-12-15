@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 340,
+   "date": "2026-12-15",
+   "label": "1215 LG Innotek投3万亿韩元扩产芯片基板",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "LG Innotek投3万亿韩元扩产芯片基板"
+   ],
+   "pages": [
+    "issues/340/1.webp",
+    "issues/340/2.webp",
+    "issues/340/3.webp",
+    "issues/340/4.webp",
+    "issues/340/5.webp"
+   ],
+   "pagesEn": [
+    "issues/340/en/1.webp",
+    "issues/340/en/2.webp",
+    "issues/340/en/3.webp",
+    "issues/340/en/4.webp",
+    "issues/340/en/5.webp"
+   ]
+  },
+  {
    "serial": 339,
    "date": "2026-12-15",
    "label": "1215 SK海力士投M17三星扩平泽P5",
