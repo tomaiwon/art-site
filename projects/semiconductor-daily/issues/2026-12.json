@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 338,
+   "date": "2026-12-15",
+   "label": "1215 英伟达新一代算力系统只租不卖",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "英伟达新一代算力系统只租不卖"
+   ],
+   "pages": [
+    "issues/338/1.webp",
+    "issues/338/2.webp",
+    "issues/338/3.webp",
+    "issues/338/4.webp",
+    "issues/338/5.webp"
+   ],
+   "pagesEn": [
+    "issues/338/en/1.webp",
+    "issues/338/en/2.webp",
+    "issues/338/en/3.webp",
+    "issues/338/en/4.webp",
+    "issues/338/en/5.webp"
+   ]
+  },
+  {
    "serial": 337,
    "date": "2026-12-14",
    "label": "1214 NAND现货价周跌20%引存储担忧",
