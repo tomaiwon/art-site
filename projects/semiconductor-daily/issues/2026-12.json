@@ -2,6 +2,30 @@
  "month": "2026-12",
  "issues": [
   {
+   "serial": 341,
+   "date": "2026-12-16",
+   "label": "1216 英伟达向甲骨文提供157亿美元融资",
+   "edition": null,
+   "kind": "single",
+   "titles": [
+    "英伟达向甲骨文提供157亿美元融资"
+   ],
+   "pages": [
+    "issues/341/1.webp",
+    "issues/341/2.webp",
+    "issues/341/3.webp",
+    "issues/341/4.webp",
+    "issues/341/5.webp"
+   ],
+   "pagesEn": [
+    "issues/341/en/1.webp",
+    "issues/341/en/2.webp",
+    "issues/341/en/3.webp",
+    "issues/341/en/4.webp",
+    "issues/341/en/5.webp"
+   ]
+  },
+  {
    "serial": 340,
    "date": "2026-12-15",
    "label": "1215 LG Innotek投3万亿韩元扩产芯片基板",
@@ -106,20 +130,8 @@
    "titles": [
     "美国限制量子计算与晶背供电软件出口"
    ],
-   "pages": [
-    "issues/336/1.webp",
-    "issues/336/2.webp",
-    "issues/336/3.webp",
-    "issues/336/4.webp",
-    "issues/336/5.webp"
-   ],
-   "pagesEn": [
-    "issues/336/en/1.webp",
-    "issues/336/en/2.webp",
-    "issues/336/en/3.webp",
-    "issues/336/en/4.webp",
-    "issues/336/en/5.webp"
-   ]
+   "pages": [],
+   "pagesEn": []
   },
   {
    "serial": 335,
