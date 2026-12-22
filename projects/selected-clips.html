@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="《黄人哉节选》，黄熠于 2026 年 11 月制作的个人影像节选。">
+<link rel="canonical" href="https://yihuang.art/projects/selected-clips.html">
+<link rel="stylesheet" href="project-nav.css">
+<title>Selected Clips by Yi Huang 黄人哉节选</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#000;scroll-padding-top:82px;font-synthesis:none;color-scheme:dark}
+  body{margin:0;color:#fff}
+  #page{min-height:100vh;padding:80px 22px}
+  .info-box{max-width:760px;margin:0 auto;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+  .info-box h1{font-size:28px;font-weight:500;letter-spacing:.3px;margin:0 0 26px;color:#ddd}
+  .info-box p{font-size:12px;line-height:1.5;margin:0 0 22px}
+  .en{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;color:#ddd}
+  .zh{font-family:SimSun,"宋体","Songti SC",serif;font-weight:700;color:#eee}
+  .info-box .caption{font-size:12px;color:#888;line-height:1.55}
+  .lang-divider{border:0;border-top:1px solid #333;margin:42px 0 36px}
+  .footer-divider{border:0;border-top:1px solid #333;margin:54px 0 28px}
+  .self-reflection{display:flex;gap:40px}
+  .self-reflection p{width:50%;margin:0}
+  .film-wrap{margin-top:26px;padding-bottom:40px;min-height:calc(100svh - 150px)}
+  .film-wrap h2{font-size:12px;font-weight:500;color:#888;margin:0 0 12px}
+  .film-wrap video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;margin:auto}
+  .info-box .film-fallback{margin:16px auto 0;text-align:center}
+  .film-fallback a{color:inherit;text-underline-offset:3px}
+  .nav-right{display:flex;gap:18px}
+  @media(max-width:860px){
+    .nav-left,.nav-right{top:16px;font-size:20px;background:#000;opacity:1}
+    .nav-left{left:22px}.nav-right{right:22px;gap:14px}
+    #page{padding-top:68px}
+    .self-reflection{flex-direction:column;gap:20px}
+    .self-reflection p{width:100%}
+  }
+</style>
+</head>
+<body>
+<nav aria-label="作品页导航">
+  <div class="nav-left"><a class="pn-d" href="../work.html#practice">BACK</a><a class="pn-m" href="../mobile.html#selected-clips">BACK</a></div>
+  <div class="nav-right"><a href="#info">INFO</a><a href="#film">FILM</a></div>
+</nav>
+<main id="page">
+<div class="info-box">
+  <section id="info" aria-labelledby="about-title">
+    <h1 id="about-title">ABOUT</h1>
+    <div lang="en">
+      <p class="en">Selected Clips by Yi Huang<br>
+      Practice Series<br>
+      Moving Image Compilation · November 2026</p>
+
+      <p class="en">Made and edited by Yi Huang.</p>
+      <p class="en">Content: A short selection from my films and digital image experiments. Live-action footage sits alongside ceramic forms, animated graphics and compositing tests; the same vessel returns as a physical object, a surface for images, and a moving graphic.</p>
+      <p class="en caption">Format: Single-channel digital video · colour · sound · 1920 × 1080 · 01:07<br>
+      Techniques: Montage, compositing and 3D animation.</p>
+    </div>
+    <hr class="lang-divider">
+    <div class="zh" lang="zh-CN">
+      <p>《黄人哉节选》<br>
+      过往实践<br>
+      影像节选 · 2026 年 11 月</p>
+
+      <p>制作与剪辑：黄熠</p>
+      <p>内容：从个人影像和数字画面试验中剪出的一分钟节选。实拍、陶瓷器物、动态图形和合成试验交替出现；同一只瓶子时而是实物，时而是承载影像的表面，也会变成运动的图形。</p>
+      <p class="caption">形式：单频数字影像 · 彩色 · 有声 · 1920 × 1080 · 1 分 07 秒<br>
+      技术：蒙太奇、影像合成、三维动画。</p>
+    </div>
+  </section>
+
+  <hr class="footer-divider">
+  <section class="film-wrap" id="film" aria-labelledby="film-label">
+    <h2 id="film-label">FILM</h2>
+    <video controls playsinline preload="none" width="1920" height="1080" poster="selected-clips/poster.webp" aria-label="黄人哉节选">
+      <source src="selected-clips/film.mp4" type="video/mp4">
+    </video>
+    <p class="film-fallback en caption"><a href="selected-clips/film.mp4">打开视频 / Open video</a></p>
+  </section>
+</div>
+</main>
+</body>
+</html>
