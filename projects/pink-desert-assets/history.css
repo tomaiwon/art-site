@@ -47,3 +47,30 @@ figcaption{font:400 12px/1.55 var(--en); color:var(--caption); margin:8px 0 0}
   .pair figure+figure{margin-top:0}
   .chapter,.timeline,.download{padding-top:34px}
 }
+
+/* The reference project keeps the notes up front and jumps to the work at the end. */
+.project-header{position:fixed; z-index:1000; top:0; left:0; width:100%; height:68px; background:#000}
+.project-actions{display:flex; gap:24px}
+main.wrap{padding-top:80px}
+#info,#game{scroll-margin-top:80px}
+#info:focus,#game:focus{outline:none}
+h1{margin:0 0 14px}
+.zh-title{font-family:var(--zh); margin-inline-start:.65em}
+.work-meta,.byline{font:500 12px/1.5 var(--en); color:var(--heading)}
+.work-meta{margin:0 0 13px}
+.byline{margin:0 0 26px}
+.lede{max-width:56em; margin-bottom:26px}
+.chapter h2{margin:6px 0 17px}
+.chapter-info .count,.chapter-info .over{display:inline; margin-inline-end:6px}
+.chapter:target{border-top:1px solid #555}
+.chapter p:not(.over),.timeline li{line-height:1.6}
+.game{padding:42px 0; border-bottom:1px solid var(--rule)}
+.game-stage{margin:18px 0 12px; position:relative; aspect-ratio:16/9; border:1px solid #292929; background:#000; overflow:hidden}
+.game-stage img,.game-stage iframe{display:block; width:100%; height:100%; border:0}
+.game-stage img{object-fit:cover}
+.game-start{position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); padding:11px 19px; border:1px solid #ddd; background:#000; color:#fff; font:500 14px/1.35 var(--en); white-space:nowrap; cursor:pointer}
+.game-start span{display:block; font:400 12px/1.5 var(--zh)}
+.game-start:hover,.game-start:focus-visible{background:#eee; color:#000}
+.game-note{font:400 12px/1.55 var(--en); color:#999}
+.game-note a{margin-inline-start:8px}
+@media(max-width:650px){.project-actions{gap:15px; right:22px}.game-note a{display:inline-block; margin:5px 0 0}}
