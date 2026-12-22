@@ -7,7 +7,7 @@
 <meta name="description" content="从《情迷海南岛》的概念图，到海灵思群岛：黄熠的游戏《粉色沙漠》项目发展史。">
 <link rel="canonical" href="https://yihuang.art/projects/pink-desert.html">
 <link rel="stylesheet" href="project-nav.css">
-<link rel="stylesheet" href="pink-desert-assets/history.css?v=4">
+<link rel="stylesheet" href="pink-desert-assets/history.css?v=5">
 </head>
 <body id="top">
 <a class="skip" href="#info">跳至正文</a>
@@ -16,20 +16,37 @@
 <nav class="nav-right project-actions" aria-label="项目导航"><a href="#info">INFO</a><a href="#game">GAME</a></nav>
 </header>
 <main class="wrap">
-<section class="hero" id="info" aria-labelledby="title" tabindex="-1">
-<div class="intro">
-<h1 id="title"><span lang="en">The Pink Desert</span><span class="zh-title">粉色沙漠</span></h1>
-<p class="work-meta"><span lang="en">Project History</span> · 项目发展史 · 2024–2026</p>
-<p class="byline">黄熠 <span lang="en">Yi Huang</span></p>
-<p class="lede">从一套未完成的海南岛效果图，到一座能开采、航行、争夺的岛。现实里的半导体新闻在这里成为会落地、会变形、也会改变战局的东西。</p>
+<section class="about" id="info" aria-labelledby="about-title" tabindex="-1">
+<h1 id="about-title">ABOUT</h1>
+
+<div class="about-en" lang="en">
+  <p><strong>The Pink Desert</strong><br>Digital Media Ontology Series<br>Interactive Game · Semiconductor Supply Chains<br>2024–2026</p>
+  <p>Producer: Yi Huang</p>
+  <p>Content: <i>The Pink Desert</i> is a browser game set on Holince, an island that exports quartz sand and imports mining equipment. The project grew out of <i>Remote Fantasy</i>, a 2024 study of Hainan. In the first playable prototype, a news story could be tagged, but the tag barely changed the world.</p>
+  <p>The island rebuild asks what that choice can change. In one prototype, a misclassified story becomes a creature that pursues the player. Mining, shipping and landing give the supply chain a geography that players have to cross.</p>
+  <figure class="work-still">
+    <img src="pink-desert-assets/cover.webp" width="1920" height="1080" alt="Quartz pillars, a pink ribbon and boats on the Holince title screen" fetchpriority="high">
+    <figcaption>Fig. 01 / Holince title screen, captured in Godot</figcaption>
+  </figure>
+  <p class="format">Format: Browser Game<br>Tech: Godot, GDScript, WebGL</p>
 </div>
-<figure class="hero-art">
-<img src="pink-desert-assets/cover.webp" width="1920" height="1080" alt="青绿色海上升起暖白色砂岩峰柱，粉色丝带绕过其间，栈桥与小船穿过群岛" fetchpriority="high">
-<figcaption>图 01 / 群岛封页 V9 · Godot 实机画面</figcaption>
-</figure>
+
+<hr class="language-divider">
+
+<div class="about-zh" lang="zh-CN">
+  <p><strong>《粉色沙漠》</strong><br>数字媒介本体系列<br>互动游戏 · 半导体供应链<br>2024–2026</p>
+  <p>制作人：黄熠</p>
+  <p>内容：《粉色沙漠》是一款发生在海灵思岛上的网页游戏。岛上把石英砂运出去，再用船运进采矿设备。项目从 2024 年的《情迷海南岛》延伸而来。最初的可玩原型只能给新闻打标签，选了什么，几乎不改变屏幕里的世界。</p>
+  <p>移到岛上以后，新闻的分类才有了可见的后果。在早期的一版里，分错的新闻会变成追过来的怪兽。矿区、港口和登陆点也不再只是背景：玩家要亲自走过这些地方，才看得见一条供应链怎么运转。</p>
+  <figure class="work-still">
+    <img src="pink-desert-assets/holince-harbor.webp" width="1600" height="900" alt="海灵思西港与相邻的露天采石场，船道沿崖壁展开" loading="lazy" decoding="async">
+    <figcaption>海灵思西港与露天采石场 · 引擎实机</figcaption>
+  </figure>
+  <p class="format">形式：网页游戏<br>技术：Godot、GDScript、WebGL</p>
+</div>
 </section>
 <nav class="chapter-nav" aria-label="章节目录">
-<p class="over">INDEX / 发展脉络</p>
+<h2>项目发展史</h2>
 <ol>
 <li><a href="#origin">01 缘起与破局</a></li>
 <li><a href="#news">02 荒岛与新闻雨</a></li>
@@ -72,6 +89,17 @@
 </section>
 <section class="timeline" aria-labelledby="milestones"><p class="over">2024 — 2026.12 / TIMELINE</p><h2 id="milestones">十二个发展节点</h2><ol><li><span>2024</span>《情迷海南岛》留下地貌与世界观概念。</li><li><span>10.30–11.03</span>从办公室标签原型改用 Godot，聚焦一座岛。</li><li><span>11.04–05</span>高空镜头与新闻雨首次进入场景。</li><li><span>11.06–10</span>采矿到海运的循环成形，项目定名。</li><li><span>11.17–21</span>攻岛、跨海登陆和终局原型。</li><li><span>11.15–25</span>拼贴、像素、水粉、木刻之间试色。</li><li><span>11.28</span>法比清线定向，九区群岛成形。</li><li><span>11.28–12.03</span>硅晶石兽与硬件兵种形成两套材料语言。</li><li><span>12.04–19</span>从张家界峰林到可操控的石碑封页。</li><li><span>12.19–20</span>重做入岛加载，并搭出植物争抢试验。</li><li><span>12.21</span>山体雕凿成洞口、平台与码头。</li><li><span>12.22</span>全岛网页版发布，默认开放出兵数量。</li></ol></section>
 </article>
+<section class="reflection" aria-labelledby="reflection-title">
+  <div lang="zh-CN">
+    <h2 id="reflection-title">自检</h2>
+    <p>把新闻从列表搬到岛上，只是第一步。如果删掉新闻，攻岛还是照样玩，那它就还没进入玩法。接下来要验证的是：一条现实消息，能不能让玩家真的改一次路线，或者放弃一次原本打算做的选择。</p>
+  </div>
+  <div lang="en">
+    <h2>Self Reflection</h2>
+    <p>Moving the news from a list onto an island is only a first step. If the siege plays the same without it, the news has not become part of the game. The next test is whether one real story can make a player take a different route or give up a choice they had planned to make.</p>
+  </div>
+</section>
+<p class="copyright" lang="en">© 2026 All Rights Reserved.</p>
 <section class="game" id="game" tabindex="-1" aria-labelledby="game-title">
   <p class="over">INTERACTIVE WORK / 交互作品</p>
   <h2 id="game-title">GAME <span class="zh-title">海灵思群岛</span></h2>

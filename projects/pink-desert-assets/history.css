@@ -74,3 +74,20 @@ h1{margin:0 0 14px}
 .game-note{font:400 12px/1.55 var(--en); color:#999}
 .game-note a{margin-inline-start:8px}
 @media(max-width:650px){.project-actions{gap:15px; right:22px}.game-note a{display:inline-block; margin:5px 0 0}}
+
+/* Standard ABOUT sequence: English notes, divider, Chinese notes, archive, reflection. */
+.about{scroll-margin-top:80px}
+.about h1{margin:0 0 26px}
+.about-en{font:500 12px/1.5 var(--en); color:var(--heading)}
+.about-zh{font:700 12px/1.5 var(--zh); color:var(--body)}
+.about p{margin:0 0 22px}
+.about .work-still{margin:34px 0 14px}
+.about .format{color:var(--caption)}
+.language-divider{margin:42px 0 36px; border:0; border-top:1px solid var(--rule)}
+.about .format:last-child{margin-bottom:0}
+.chapter-nav h2{margin:0 0 12px; font-size:16px}
+.reflection{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:0 0 30px;margin-top:42px}
+.reflection h2{margin:0 0 14px}
+.reflection [lang="en"]{font:500 12px/1.5 var(--en);color:var(--heading)}
+.copyright{font:500 12px/1.5 var(--en);color:var(--caption)}
+@media(max-width:650px){.reflection{grid-template-columns:1fr;gap:22px}}
