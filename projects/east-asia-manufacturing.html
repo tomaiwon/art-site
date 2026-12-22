@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>East Asia Manufacturing 东亚制造 | Yi Huang</title>
+<meta name="description" content="黄熠的东亚半导体自动化新闻系统，从公开来源采集、事件归并和核对，到双语出刊和公开监测。">
+<link rel="canonical" href="https://yihuang.art/projects/east-asia-manufacturing.html">
+<link rel="stylesheet" href="project-nav.css">
+<style>
+*{box-sizing:border-box}
+html{background:#000;color:#ddd;scroll-padding-top:82px;font-synthesis:none;color-scheme:dark}
+body{margin:0;font:500 12px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif}
+main{width:calc(100% - 44px);max-width:760px;margin:auto;padding:80px 0 56px}
+h1{font-size:28px;font-weight:500;letter-spacing:.3px;margin:0 0 26px}
+h2{font-size:18px;margin:0 0 18px}
+p{margin:0 0 22px}
+.zh{font-family:SimSun,"宋体","Songti SC",serif;font-weight:700;color:#eee}
+a{color:inherit;text-underline-offset:3px}
+figure{margin:28px 0 22px}
+img{width:100%;height:auto;display:block}
+figcaption,.small{font-size:12px;color:#888;margin-top:8px}
+.section{border-top:1px solid #333;margin-top:38px;padding-top:28px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{padding:12px 0;border-top:1px solid #333}
+.steps li:last-child{border-bottom:1px solid #333}
+.steps b{display:inline-block;margin-right:10px}
+.steps span{display:block;color:#aaa;margin-top:4px}
+.samples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.samples figcaption{grid-column:1/-1;margin-top:0}
+.actions{display:flex;flex-wrap:wrap;gap:10px 20px;margin:0 0 15px}
+.actions a{display:inline-block;padding:6px 0}
+.nav-right{display:flex;gap:18px}
+.skip{position:absolute;top:8px;left:22px;transform:translateY(-200%);z-index:1100;background:#000;color:#fff;padding:10px}
+.skip:focus{transform:none}
+@media(max-width:860px){
+.nav-left,.nav-right{top:16px;font-size:20px;background:#000;opacity:1}
+.nav-left{left:22px}.nav-right{right:22px;gap:14px}
+main{padding-top:68px}
+}
+@media(max-width:550px){.pair{grid-template-columns:1fr;gap:0}}
+</style>
+</head>
+<body>
+<a class="skip" href="#info">跳至正文</a>
+<nav class="nav-left" aria-label="返回作品列表"><a class="pn-d" href="../work.html#digital">BACK</a><a class="pn-m" href="../mobile.html#east-asia-manufacturing">BACK</a></nav>
+<nav class="nav-right" aria-label="项目导航"><a href="#info">INFO</a><a href="#live">LIVE</a></nav>
+<main>
+<section id="info" aria-labelledby="about-title">
+  <h1 id="about-title">ABOUT</h1>
+  <div lang="en">
+    <p><strong>East Asia Manufacturing</strong><br>Digital Media Ontology Series<br>Automated News System · East Asian Semiconductors<br>2026–</p>
+    <p>Producer: Yi Huang</p>
+    <p>East Asia Manufacturing is a news system for the East Asian semiconductor industry. It gathers public reports and announcements, groups coverage of the same event, and turns selected stories into bilingual issues of <i>Semiconductor Daily</i>. The report is the published output; the system also makes the work before publication visible.</p>
+  </div>
+  <figure>
+    <img src="semiconductor-daily/portfolio/img/live-top.jpg" width="1400" height="875" fetchpriority="high" alt="新闻监测台同屏展示采集和出刊时间表、处理阶段、来源以及往期成品">
+    <figcaption>图 01 / 公开监测台的历史截图。图片中的数字不代表当前运行状态。<br><span lang="en">Fig. 01 / Archive screenshot of the public monitor, not a live reading.</span></figcaption>
+  </figure>
+  <div class="section zh">
+    <p><strong>《东亚制造》</strong><br>数字媒介本体系列<br>自动化新闻系统 · 东亚半导体产业<br>2026 至今</p>
+    <p>制作人：黄熠</p>
+    <p>内容：《东亚制造》从公开报道、企业公告和机构发布中采集消息，把多家媒体对同一件事的报道归到一起，核对来源和关键数字，再把入选的事件编成双语《半导体早午晚报》。《半导体早午晚报》是系统的出版物，监测台则把成品背后的采集、筛选、排期和出刊过程公开出来。</p>
+    <p>形式：自动化新闻系统、公开监测台、双语数字刊物<br>技术：Python、定时任务、模型辅助筛选和写稿、程序化排版</p>
+  </div>
+</section>
+<section class="section" aria-labelledby="flow-title">
+  <h2 id="flow-title" class="zh">一条新闻怎么出刊</h2>
+  <ol class="steps">
+    <li><b class="zh">01 采集与归并</b>同一件事只建一个事件，保留相关报道和原始链接。<span lang="en">Collect public reports, group duplicate coverage, and retain source links.</span></li>
+    <li><b class="zh">02 筛选与核对</b>看事件落在哪个产业环节，检查来源和关键数字，再决定是否出刊。<span lang="en">Identify the part of the supply chain affected and check sources and key figures before selecting a story.</span></li>
+    <li><b class="zh">03 双语出刊与归档</b>同一事件做成中英文图文；监测台记录处理和发布进度。<span lang="en">Generate Chinese and English editions and log processing and publication in the monitor.</span></li>
+  </ol>
+  <figure>
+    <img src="semiconductor-daily/portfolio/img/shot-pipeline.jpg" width="1400" height="875" loading="lazy" decoding="async" alt="东亚制造历史工作流节点图，从采集、筛选、核对延伸到生产和发布">
+    <figcaption>图 02 / 开发中的流程图 / Pipeline during development</figcaption>
+  </figure>
+</section>
+<section class="section" aria-labelledby="editions-title">
+  <h2 id="editions-title" class="zh">出版物：《半导体早午晚报》</h2>
+  <p class="zh">从手工挑稿、试排版，到按事件自动出刊。下面是单则新闻版的三个封面。专题作品集保留了早期版本、版式迭代和自动发布测试。</p>
+  <p lang="en">These three covers are from the single-story edition. The publication archive documents the transition from manual curation to automated publishing.</p>
+  <figure class="samples">
+    <img src="semiconductor-daily/portfolio/img/single-110.jpg" width="640" height="800" loading="lazy" decoding="async" alt="第 110 期单则新闻封面">
+    <img src="semiconductor-daily/portfolio/img/single-111.jpg" width="640" height="800" loading="lazy" decoding="async" alt="第 111 期单则新闻封面">
+    <img src="semiconductor-daily/portfolio/img/single-112.jpg" width="640" height="800" loading="lazy" decoding="async" alt="第 112 期单则新闻封面">
+    <figcaption>图 03–05 / 第 110、111、112 期封面 / Covers for issues 110, 111 and 112</figcaption>
+  </figure>
+</section>
+<section class="section" id="live" aria-labelledby="live-title">
+  <h2 id="live-title">LIVE <span class="zh">监测台与出版档案</span></h2>
+  <p class="zh">可在监测台查看采集、筛选和出刊的状态。实时连接不可用时，页面回退到最近一次公开快照，并标注时间。</p>
+  <p class="actions"><a href="semiconductor-daily/live/">打开监测台 / Live monitor ↗</a><a href="semiconductor-daily/">回看出版档案 / Publication archive ↗</a><a href="semiconductor-daily/issues/341/1.webp">查看第 341 期封面 ↗</a></p>
+  <p class="small"><a href="semiconductor-daily/portfolio/YiHuang_SemiconductorDaily_Portfolio.pdf">《半导体早午晚报》PDF 作品集 ↓</a></p>
+</section>
+</main>
+</body>
+</html>
