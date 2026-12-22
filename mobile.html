@@ -152,32 +152,39 @@
   @media (min-width:80rem){ main{width:40%;} }
   @font-face{font-family:"TurnTitleZ";src:url("fonts/Z-turn-title-year.woff2") format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0030,U+0032,U+0036}
   .turn-title-year{font-family:"TurnTitleZ",serif}
-  /* The vase itself is the touch target; do not show a separate pause icon. */
   .home-vase.home-vase--mobile{--vase-height:clamp(80px,26vw,110px)}
-  .home-vase--mobile .home-vase__toggle{inset:0;width:100%;height:100%;opacity:1}
-  .home-vase--mobile .home-vase__toggle svg{display:none}
+  .home-wordmark{position:relative;display:flex;align-items:center;height:clamp(88px,28vw,120px)}
+  .home-wordmark .home-vase-header{width:100%}
+  .home-wordmark__scene{position:absolute;inset:0;width:100%;height:100%;visibility:hidden;pointer-events:none}
+  .home-wordmark.is-ready .home-vase-header{opacity:0;pointer-events:none}
+  .home-wordmark.is-ready .home-wordmark__scene{visibility:visible}
+  .home-wordmark__control{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:transparent;cursor:pointer}
+  .home-wordmark__control[hidden]{display:none}
+  .home-wordmark__control:focus-visible{outline:1px solid var(--ink);outline-offset:2px}
+  @media(prefers-reduced-motion:reduce){
+    .home-wordmark.is-ready .home-vase-header{opacity:1}
+    .home-wordmark__scene,.home-wordmark__control{display:none}
+  }
 
 </style>
 <link rel="stylesheet" href="projects/yi-digital-twin/home-vase.css">
-<script defer src="projects/yi-digital-twin/home-vase.js"></script>
+<script defer src="projects/yi-digital-twin/wordmark.js"></script>
 </head>
 <body>
 <div id="bg"></div>
 
 <main>
-  <div class="home-vase-header">
-    <h1 class="title">Yi Huang</h1>
-    <figure class="home-vase home-vase--mobile" data-home-vase data-turn-src="projects/yi-digital-twin/vase-turn.webp">
-      <div class="home-vase__drift">
-        <img class="home-vase__still" src="projects/yi-digital-twin/vase.webp" width="160" height="240" alt="仿哥釉开片瓶">
-      </div>
-      <button class="home-vase__toggle" type="button" aria-label="暂停瓷瓶动效 / Pause vase animation" aria-pressed="false" hidden>
-        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-          <path class="home-vase__pause" d="M5 3v10m6-10v10" fill="none" stroke="currentColor" stroke-width="1.5"/>
-          <path class="home-vase__play" d="M5 3l7 5-7 5z" fill="currentColor"/>
-        </svg>
-      </button>
-    </figure>
+  <div class="home-wordmark" data-home-wordmark>
+    <div class="home-vase-header">
+      <h1 class="title">Yi Huang</h1>
+      <figure class="home-vase home-vase--mobile">
+        <div class="home-vase__drift">
+          <img class="home-vase__still" src="projects/yi-digital-twin/vase.webp" width="160" height="240" alt="仿哥釉开片瓶">
+        </div>
+      </figure>
+    </div>
+    <canvas class="home-wordmark__scene" aria-hidden="true" data-model-src="projects/yi-digital-twin/wordmark-vase.glb"></canvas>
+    <button class="home-wordmark__control" type="button" aria-label="暂停标题动效 / Pause title animation" aria-pressed="false" hidden></button>
   </div>
 
   <div class="section">
