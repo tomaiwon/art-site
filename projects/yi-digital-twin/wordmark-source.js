@@ -47,29 +47,17 @@ for(const ch of 'Yi Huang'){
  x+=adv-.017;
 }
 const g=letters.at(-1), right=x-.07, baseX=right+.61;
-let seed=934; function random(){seed=(Math.imul(seed,1664525)+1013904223)|0;return (seed>>>0)/4294967296;}
-function crackle(){
- const c=document.createElement('canvas');c.width=c.height=256;
- const ctx=c.getContext('2d'),data=ctx.createImageData(256,256),pts=[];
- for(let i=0;i<105;i++)pts.push([random()*256,random()*256]);
- for(let y=0;y<256;y++)for(let x=0;x<256;x++){
-  let a=1e10,b=1e10;for(const p of pts){
-   let dx=Math.abs(x-p[0]);dx=Math.min(dx,256-dx);const dy=y-p[1],d=dx*dx+dy*dy;
-   if(d<a){b=a;a=d;}else if(d<b)b=d;
-  }
-  const edge=Math.sqrt(b)-Math.sqrt(a),f=edge<.55?206:edge<1.1?226:245;
-  const i=(y*256+x)*4,k=f+(random()-.5)*14;data.data[i]=k;data.data[i+1]=k;data.data[i+2]=k;data.data[i+3]=255;
- }ctx.putImageData(data,0,0);
- const tex=new THREE.CanvasTexture(c);tex.wrapS=THREE.RepeatWrapping;tex.wrapT=THREE.RepeatWrapping;tex.repeat.set(1.8,1.7);
- tex.anisotropy=4;return tex;
-}
 let vasePivot=new THREE.Group();
 scene.add(vasePivot);
-const gltf=await new GLTFLoader().loadAsync(canvas.dataset.modelSrc);
+const [gltf,crack]=await Promise.all([
+ new GLTFLoader().loadAsync(canvas.dataset.modelSrc),
+ new THREE.TextureLoader().loadAsync(canvas.dataset.glazeSrc)
+]);
+crack.wrapS=crack.wrapT=THREE.RepeatWrapping;crack.repeat.set(1.8,1.7);crack.anisotropy=4;
 const vaseModel=gltf.scene;
 vaseModel.updateMatrixWorld(true);
 let bound=new THREE.Box3().setFromObject(vaseModel), h=bound.max.y-bound.min.y, center=bound.getCenter(new THREE.Vector3()), scl=1.25/h;
-const crack=crackle(), glazeColor=crack.clone();glazeColor.colorSpace=THREE.SRGBColorSpace;glazeColor.needsUpdate=true;
+const glazeColor=crack.clone();glazeColor.colorSpace=THREE.SRGBColorSpace;glazeColor.needsUpdate=true;
 const porcelain=new THREE.MeshPhysicalMaterial({color:0xa3aa9d,map:glazeColor,roughness:.43,metalness:0,clearcoat:.29,clearcoatRoughness:.40,bumpMap:crack,bumpScale:.003,roughnessMap:crack});
 vaseModel.traverse(n=>{
  if(!n.isMesh)return;
