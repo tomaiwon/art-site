@@ -3,3 +3,22 @@
 @media(max-width:850px){.wrap{width:calc(100% - 48px)}.hero{gap:24px}.chapter{gap:28px}.chapter-nav{grid-template-columns:auto 1fr}}
 @media(max-width:650px){.wrap{width:calc(100% - 36px)}.mast{padding:16px 0;font-size:.7rem}.hero{grid-template-columns:1fr;padding-top:12px;gap:8px}.intro{padding:12px 0}.hero h1{font-size:clamp(2.9rem,13vw,5rem)}.hero-art{margin-inline:-18px}.hero-art figcaption{margin-inline:18px}.chapter-nav{display:block}.chapter-nav ol{display:grid;grid-template-columns:1fr 1fr;gap:5px 12px;margin-top:9px}.chapter,.chapter:not(.wide):nth-child(even),.chapter.wide{display:flex;flex-direction:column;align-items:stretch;padding:39px 0;gap:19px}.chapter:not(.wide):nth-child(even) .chapter-info{margin-inline:0}.chapter h2{font-size:2rem}.wide .chapter-info{display:block}.pair,.download{grid-template-columns:1fr}.pair{gap:19px}.download{padding:36px 0 46px}.pdf{justify-self:start}.lede{margin:.9rem 0 .5rem}}
 .timeline{border-bottom:1px solid var(--rule);padding:clamp(38px,6vw,75px) 0}.timeline h2{font-size:clamp(1.65rem,3.2vw,2.65rem);line-height:1.2;margin:.4em 0 1em}.timeline ol{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 30px;margin:0;padding:0;font-size:.94rem}.timeline li{display:grid;gap:.3rem;padding:13px 0;border-top:1px solid var(--rule)}.timeline li span{font:700 .8rem/1.25 var(--mono);color:var(--red)}@media(max-width:650px){.timeline ol{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 19px}}
+
+/* Use the portfolio's lettering for display; let the long Chinese text use the
+   same Song-style stack as the other project notes, at a readable web size. */
+@font-face{font-family:HistoryNumbers;src:url("../../fonts/N.ttf") format("truetype");font-display:swap;unicode-range:U+0030-0039}
+:root{--title:"EFont","ZFont","Songti SC","SimSun",serif;--serif:"Helvetica Neue",Arial,"SimSun","Songti SC","Noto Serif CJK SC",serif;--small:"HistoryNumbers","EFont","Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;--ink:#242321;--mute:#595851;--rule:#a9a198;--red:#8b3c34}
+body{font-synthesis:none;font-size:1rem;line-height:1.8}
+.mast{align-items:center;font:400 .78rem/1.4 var(--small);letter-spacing:.12em}
+.mast .nav-left{position:static;z-index:auto;font-size:1.35rem;letter-spacing:.09em;opacity:.78}
+.hero h1,.hero .sub,.chapter h2,.timeline h2,.download h2{font-family:var(--title);font-weight:400;letter-spacing:.01em}
+.hero h1{font-size:clamp(2.65rem,4.25vw,4.35rem);line-height:1.18}
+.hero .sub{font-size:clamp(1.25rem,1.65vw,1.65rem);line-height:1.4}
+.chapter h2,.download h2{font-size:clamp(1.55rem,2.35vw,2.5rem);line-height:1.32}
+.timeline h2{font-size:clamp(1.55rem,2.35vw,2.5rem)}
+.over,.count,figcaption,.timeline li span,.pdf small{font-family:var(--small);font-weight:400}
+.over{letter-spacing:.09em}.count{letter-spacing:.025em}
+figcaption{font-size:.82rem;line-height:1.55;letter-spacing:.02em}
+.chapter-nav a,.play,.pdf{font-family:"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif}
+.chapter-nav a{font-size:.91rem}.pdf,.play{font-weight:500}
+@media(max-width:650px){.hero h1{font-size:clamp(2.55rem,10.6vw,3.7rem)}.chapter h2{font-size:1.72rem}.mast .nav-left{font-size:1.2rem}}
