@@ -45,7 +45,22 @@
   #video-section{ position:absolute; inset:0; }
   #video-section iframe{ width:100%; height:100%; border:0; }
   #info-section{ position:absolute; inset:0; display:none; overflow-y:auto; padding:80px 22px; background:#000; }
-  .zh-gallery{ padding-bottom:80px; }
+  .film-cover,.film-pair figure{ margin:0; }
+  .film-cover .work-image,.film-pair .work-image{ height:auto; }
+  .film-cover figcaption,.film-pair figcaption{ margin:8px 0 18px; }
+  .film-notes{ border-top:1px solid #333; margin-top:38px; padding-top:25px; }
+  .film-notes h2,.film-notes h3{ color:#ddd; font-family:"SimSun","宋体","Songti SC",serif; margin:0 0 14px; font-weight:700; }
+  .film-notes h2{ font-size:18px; }
+  .film-notes h3{ font-size:14px; margin-top:28px; }
+  .film-notes h2 span,.film-notes h3 span{ margin-left:.6em; font:500 .86em/1.4 "Helvetica Neue",Helvetica,Arial,sans-serif; color:#999; }
+  .film-notes a{ color:inherit; text-underline-offset:3px; }
+  .film-pair{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+  .film-pair .work-image{ margin:0; }
+  .film-objects{ margin:14px 0 0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+  .film-objects div{ border-top:1px solid #333; padding-top:12px; }
+  .film-objects dt{ color:#eee; font-size:12px; font-weight:700; }
+  .film-objects dd{ margin:6px 0 0; color:#aaa; font-size:12px; line-height:1.55; }
+  @media(max-width:620px){.film-objects,.film-pair{grid-template-columns:1fr;gap:12px}}
 </style>
 </head>
 <body>
@@ -67,7 +82,7 @@
     <h1>ABOUT</h1>
 
     <p class="en" lang="en">As Fables Go By<br>
-    Independent film · 2026 · 24 min<br>
+    Independent film · 2026 · 24:21<br>
     Digital Media Ontology Series · History of telecommunications</p>
 
     <p class="en" lang="en">Producer: Yi Huang</p>
@@ -90,9 +105,12 @@ Time misaligns at Loch Ken in southern Scotland, where they intertwine into an i
 Unrevealed realities shatter the imagination of personal pilgrimage. That frequency band, concealed within the opening lines of verse, carries the carrier wave transmitted to Denmark's Great Northern Radio Station. Only those from JJ Thomas Avenue possess the means to demodulate it...
     </p>
 
-    <img class="work-image tight" src="../images/as0.png" alt="《洋务运动》剧照 / As Fables Go By film still">
+    <figure class="film-cover">
+      <img class="work-image tight" src="asfablesgoby-assets/viaduct-0040.webp" width="1520" height="855" alt="人物背对镜头走向黑白画面里的兰布利高架桥" loading="lazy" decoding="async">
+      <figcaption class="caption">00:40 · 兰布利高架桥，正片剧照 / Lambley Viaduct, frame from the full film</figcaption>
+    </figure>
 
-    <p class="en caption" lang="en">Format: 24-minute film, with installation, ceramics and publication<br>
+    <p class="en caption" lang="en">Format: Single-channel 4K digital video · colour and black-and-white · stereo · 24:21<br>
     The video on this page is the 1:14 trailer.</p>
 
 
@@ -100,7 +118,7 @@ Unrevealed realities shatter the imagination of personal pilgrimage. That freque
     <hr class="lang-divider">
 
     <p class="zh">洋务运动<br>
-    独立影像 · 2026 · 24 分钟<br>
+    独立影像 · 2026 · 24 分 21 秒<br>
     数字媒介本体系列 · 媒介史：通信</p>
 
     <p class="zh">制作人：黄熠</p>
@@ -116,16 +134,66 @@ Unrevealed realities shatter the imagination of personal pilgrimage. That freque
       一八七六，首批洋务学子赴英学习有线电报技术，二零二五，共和国自费留学生赴英学习当代艺术实践。时间在南苏格兰的肯湖错位，它们交织成无形的场域自空气中遨游，被遗忘在帕顿教堂的火花塞仍在不停闪烁，但此次它不是表现存在的证明，而是呈现着似有似无不可知的长短波间奏。未公开的现实把个人朝圣的想象击碎，那段藏在诗句开头的频段流通着发射至丹麦大北无线电装置里的载波，能够解调它的人只来自于JJ托马斯大道……
     </p>
 
-    <p class="zh caption format-note">形式：24 分钟影像，另有装置、陶瓷与纸质书<br>
+    <p class="zh caption format-note">形式：单频道 4K 数字影像 · 彩色及黑白 · 立体声 · 24 分 21 秒<br>
     本页播放器为 1 分 14 秒预告。</p>
 
-    <div class="zh-gallery">
-      <img class="work-image" src="../images/as1.png" alt="still 03">
-      <img class="work-image" src="../images/as2.png" alt="still 04">
-      <img class="work-image" src="../images/as3.png" alt="still 05">
-      <img class="work-image" src="../images/as4.png" alt="still 06">
-      <img class="work-image" src="../images/as5.png" alt="still 07">
-    </div>
+    <section class="film-notes" aria-labelledby="film-notes-title">
+      <h2 id="film-notes-title">原片选帧 <span lang="en">Film Stills</span></h2>
+      <p class="zh">影片借用麦克斯韦的讽刺诗<a href="https://www.poetryfoundation.org/poems/45778/to-the-chief-musician-upon-nabla-a-tyndallic-ode">《致纳布拉的首席乐师》</a>第 II、IV、VI、VII 节分段。下面的图片取自正片，时间为影片内的位置。</p>
+      <p class="en" lang="en">The film takes its four sections from stanzas II, IV, VI and VII of Maxwell’s <i>To the Chief Musician upon Nabla</i>. The images below are frames from the full film; the timecodes refer to that cut.</p>
+
+      <h3>II · 高架桥与梦境 <span lang="en">Viaduct and Dream</span></h3>
+      <p class="zh">在诺森伯兰的兰布利高架桥下，三台投影仪各投出一个颜色通道，三张黑白图像在桥底叠成彩色图像。随后进入橙色的公路梦境，从实地实验切到虚构。</p>
+      <p class="en" lang="en">Under Lambley Viaduct in Northumberland, three projections combine separate colour channels into one image. An orange-lit road sequence then carries the film from the experiment into a staged dream.</p>
+      <div class="film-pair">
+        <figure>
+          <img class="work-image" src="asfablesgoby-assets/projection-0310.webp" width="1520" height="855" alt="彩色的投影光束照在高架桥下的表面上" loading="lazy" decoding="async">
+          <figcaption class="caption">03:10 · 桥下三色投影 / Three-colour projection</figcaption>
+        </figure>
+        <figure>
+          <img class="work-image" src="asfablesgoby-assets/dream-0450.webp" width="1520" height="855" alt="梦境段里橙色天空下一条伸向远处的公路" loading="lazy" decoding="async">
+          <figcaption class="caption">04:50 · 梦境中的公路 / Road in the dream sequence</figcaption>
+        </figure>
+      </div>
+
+      <h3>IV · 帕顿 <span lang="en">Parton</span></h3>
+      <p class="zh">在麦克斯韦墓前，接收到的广播信号被转成类似摩斯码的长短节奏。到教堂访谈和留言簿出现时，原本沿麦克斯韦足迹展开的私人旅程被打断，影片转向中英之间的技术往来。</p>
+      <p class="en" lang="en">At Maxwell’s grave, a radio broadcast becomes a pattern of long and short signals. A conversation and a visitor’s book at Parton Church turn the filmmaker’s personal pilgrimage towards a longer history of technological exchange.</p>
+      <div class="film-pair">
+        <figure>
+          <img class="work-image" src="asfablesgoby-assets/parton-0950.webp" width="1520" height="855" alt="戴红帽的主角坐在麦克斯韦墓碑前，旁边摆着实验设备" loading="lazy" decoding="async">
+          <figcaption class="caption">09:50 · 麦克斯韦墓前 / At Maxwell’s grave</figcaption>
+        </figure>
+        <figure>
+          <img class="work-image" src="asfablesgoby-assets/parton-aerial-1155.webp" width="1520" height="855" alt="从正上方俯瞰帕顿墓园的石墙、草地与人物" loading="lazy" decoding="async">
+          <figcaption class="caption">11:55 · 帕顿墓园俯视 / Parton churchyard from above</figcaption>
+        </figure>
+      </div>
+
+      <h3>VI–VII · 剑桥、信号与结尾 <span lang="en">Cambridge, Signal and Ending</span></h3>
+      <p class="zh">片子到剑桥后，把墓前记录的信号转成数字动画，而不是把它解读为一句确定的话。最后一节离开实验现场，回到室内和新闻的声音，没有替前面的巧合下结论。</p>
+      <p class="en" lang="en">After Cambridge, the recorded signals reappear as digital animation rather than as a decoded message. The final section leaves the experiments behind and returns indoors to the sound of the news.</p>
+      <div class="film-pair">
+        <figure>
+          <img class="work-image" src="asfablesgoby-assets/cambridge-1605.webp" width="1520" height="855" alt="剑桥段的建筑外墙，排列着不同颜色的竖向构件" loading="lazy" decoding="async">
+          <figcaption class="caption">16:05 · 剑桥段 / Cambridge sequence</figcaption>
+        </figure>
+        <figure>
+          <img class="work-image" src="asfablesgoby-assets/signal-animation-2105.webp" width="1520" height="855" alt="黑色网格里浮动的白紫色线框人形" loading="lazy" decoding="async">
+          <figcaption class="caption">21:05 · 信号转译动画 / Signal animation</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="film-notes related-work" aria-labelledby="related-title">
+      <h2 id="related-title">展出与出版 <span lang="en">Exhibition and Publication</span></h2>
+      <p class="zh">2026 年 6 月，影片与陶器、艺术家书、视频和声音一同在皇家艺术学院毕业展展出。影片里的光绪瓷器是墓前信号装置的组成部分；展览中的手工上釉陶罐是另一件作品，像是为影片另做的一只接收器。</p>
+      <p class="en" lang="en">At the RCA degree show in June 2026, the film was presented with ceramics, an artist’s book, video and sound. The hand-built glazed vessel in the exhibition is a separate work from the Qing-period porcelain used in the radio experiment.</p>
+      <dl class="film-objects">
+        <div><dt>《无题陶器》 <span lang="en">Untitled Ceramic Vessel</span></dt><dd>2026 · 手工成型、上釉陶 · 约 22 × 18 × 22 cm<br><span lang="en">Hand-built glazed ceramic</span></dd></div>
+        <div><dt>《洋务运动》艺术家书 <span lang="en">As Fables Go By: Contemporary Art Practice Introduction</span></dt><dd>2026 · 手工装订 · A5 · 32 页。将图像、研究和制作材料重新编排。<br><span lang="en">Hand-bound artist’s book, A5, 32 pages. It brings together images, research and production material.</span></dd></div>
+      </dl>
+    </section>
 
     <hr class="footer-divider">
     <div class="self-reflection">
