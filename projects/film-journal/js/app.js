@@ -6,7 +6,7 @@
 // ============================================================
 import { SITE, STYLES, CHAPTERS } from './content.js';
 import { PHOTOS } from './photos.gen.js';
-import { ARCHIVE_CHAPTERS } from './archive-content.js?v=20261227-photo2';
+import { ARCHIVE_CHAPTERS } from './archive-content.js?v=20261227-photo3';
 import { sound } from './sound.js';
 import { ParticleWord } from './particles.js';
 import {
@@ -27,8 +27,8 @@ const store = {
 
 // ---------- 数据 ----------
 const ARCHIVE_SITE = {
-  ...SITE, logoTag: 'PHOTO', year: '2021–24', hero: 'PHOTO',
-  heroLine: 'PRACTICE / 12 CHAPTERS / 2021–2024', kicker: 'ARCHIVE / 21–24',
+  ...SITE, logoTag: 'PHOTO', year: '2020–24', hero: 'PHOTO',
+  heroLine: 'PRACTICE / 21 CHAPTERS / 2020–2024', kicker: 'ARCHIVE / 20–24',
   slogan: 'PLACES, KEPT IN LIGHT', darkKicker: '数码摄影档案', darkBig: '旧作',
   footer: 'A PHOTO ARCHIVE', accent: '#916C48',
 };
@@ -91,7 +91,7 @@ function chapterLinks(list) {
   </a>`).join('');
 }
 menu.innerHTML = `<div class="menu-group">FILM JOURNAL · 2026 胶片</div>${chapterLinks(filmChapters)}
-  <div class="menu-group"><a href="#/archive">PHOTO ARCHIVE · 2021–24 数码摄影</a></div>${chapterLinks(archiveChapters)}`;
+  <div class="menu-group"><a href="#/archive">PHOTO ARCHIVE · 2020–24 数码摄影</a></div>${chapterLinks(archiveChapters)}`;
 const archiveNav=$('[data-nav="archive"]');
 function syncCollectionNav() {
   const cfg=homeConfig(), archive=state.collection==='archive';
@@ -244,7 +244,7 @@ home.addEventListener('wheel', (e) => {
 function heroDefault() {
   const cfg=homeConfig();
   heroLine.textContent = cfg.heroLine;
-  heroSub.textContent = state.collection==='archive' ? '2021 · 2022 · 2023 · 2024' : filmChapters.map(c=>c.key).join(' · ');
+  heroSub.textContent = state.collection==='archive' ? '2020 · 2021 · 2022 · 2023 · 2024' : filmChapters.map(c=>c.key).join(' · ');
   heroSub.classList.remove('zh');
   heroHint.textContent = narrow() ? 'TAP A PHOTO' : 'SCROLL TO TRAVEL';
 }
