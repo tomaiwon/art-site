@@ -6,6 +6,7 @@
 // ============================================================
 import { SITE, STYLES, CHAPTERS } from './content.js';
 import { PHOTOS } from './photos.gen.js';
+import { ARCHIVE_CHAPTERS } from './archive-content.js';
 import { sound } from './sound.js';
 import { ParticleWord } from './particles.js';
 import {
@@ -25,8 +26,14 @@ const store = {
 };
 
 // ---------- 数据 ----------
-const chapters = CHAPTERS.map((c) => ({
-  ...c,
+const ARCHIVE_SITE = {
+  ...SITE, logoTag: 'PHOTO', year: '2021–24', hero: 'PHOTO',
+  heroLine: 'PRACTICE / 12 CHAPTERS / 2021–2024', kicker: 'ARCHIVE / 21–24',
+  slogan: 'PLACES, KEPT IN LIGHT', darkKicker: '数码摄影档案', darkBig: '旧作',
+  footer: 'A PHOTO ARCHIVE', accent: '#916C48',
+};
+const filmChapters = CHAPTERS.map((c) => ({
+  ...c, collection: 'film',
   photos: (PHOTOS[c.folder || c.id] || []).map((p, i) => ({
     ...p, i, chId: c.id,
     small: `${SITE.photoRoot}${c.folder || c.id}/${p.n}-900.webp`,
@@ -34,14 +41,25 @@ const chapters = CHAPTERS.map((c) => ({
     caption: (c.captions && c.captions[p.n]) || '',
   })),
 })).filter((c) => c.photos.length);
-chapters.forEach((c, i) => { c.idx = i; c.num = pad2(i + 1); c.photos.forEach((p) => { p.ch = c; }); });
-const byId = Object.fromEntries(chapters.map((c) => [c.id, c]));
-const TOTAL = chapters.reduce((s, c) => s + c.photos.length, 0);
-const captionOf = (p) => p.caption || `${p.ch.city} · 第 ${pad2(p.i + 1)} 格`;
+const archiveChapters = ARCHIVE_CHAPTERS.map(c => ({
+  ...c, collection: 'archive',
+  photos: c.photos.map((p, i) => ({ ...p, i, chId: c.id })),
+})).filter(c => c.photos.length);
+const collections = {film: filmChapters, archive: archiveChapters};
+const configs = {film: SITE, archive: ARCHIVE_SITE};
+const homeHash = (collection) => collection === 'archive' ? '#/archive' : '#/';
+const homeConfig = () => configs[state.collection];
+const collectionTotal = (collection) => collections[collection].reduce((s,c)=>s+c.photos.length,0);
+for (const list of Object.values(collections))
+  list.forEach((c, i) => { c.idx=i; c.num=pad2(i+1); c.photos.forEach(p=>{p.ch=c;}); });
+const chapters = [...filmChapters, ...archiveChapters];
+const byId = Object.fromEntries(chapters.map(c=>[c.id,c]));
+const captionOf = (p) => p.caption || `${p.ch.city} · 第 ${pad2(p.i+1)} 格`;
 
 const state = {
   view: null,
   chapter: null,
+  collection: 'film',
   style: STYLES.some((s) => s.id === store.get('fj-style')) ? store.get('fj-style') : 'original',
   focusN: null,
   fromRect: null,
@@ -63,13 +81,28 @@ $('.nav-back.pn-m').href = SITE.backMobile;
 
 const menu = $('#index-menu');
 const menuBtn = $('[data-nav="chapters"]');
-menu.innerHTML = chapters.map((c) => `
+function chapterLinks(list) {
+  return list.map(c=>`
   <a href="#/ch/${c.id}">
     <span class="sw" style="background:${c.accent}"></span>
     <span class="n">CH.${c.num}</span>
     <span class="t">${esc(c.key)}<small>${esc(c.title)}</small></span>
     <span class="c">${esc(c.date)} · ${c.photos.length}</span>
   </a>`).join('');
+}
+menu.innerHTML = `<div class="menu-group">FILM JOURNAL · 2026 胶片</div>${chapterLinks(filmChapters)}
+  <div class="menu-group"><a href="#/archive">PHOTO ARCHIVE · 2021–24 数码摄影</a></div>${chapterLinks(archiveChapters)}`;
+const archiveNav=$('[data-nav="archive"]');
+function syncCollectionNav() {
+  const cfg=homeConfig(), archive=state.collection==='archive';
+  $('.logo-tag').textContent=cfg.logoTag; $('.year').textContent=cfg.year;
+  $('.logo').href=homeHash(state.collection);
+  const switchToFilm = archive && narrow();
+  archiveNav.href=switchToFilm?'#/':'#/archive';
+  archiveNav.textContent=switchToFilm?'FILM':'ARCHIVE';
+  archiveNav.classList.toggle('is-active',archive&&!switchToFilm);
+  $('[data-nav="album"]').classList.toggle('is-active',!archive && state.view==='home');
+}
 const setMenu = (open) => { menu.hidden = !open; menuBtn.setAttribute('aria-expanded', String(open)); };
 menuBtn.addEventListener('click', () => setMenu(menu.hidden));
 menu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
@@ -117,10 +150,17 @@ for (let c = COLS; c >= 1; c--) RING.push([ROWS, c]);
 for (let r = ROWS - 1; r >= 2; r--) RING.push([r, 1]);
 
 // 各章节的精选照片交错排开
+let tiles = [], tileCollection = null;
+function buildHomeTiles(collection) {
+const cfg = configs[collection], list = collections[collection];
+if (tileCollection === collection) return;
+tiles.forEach(el=>el.remove());
+tileCollection = collection;
+rot = 0;
 const ringItems = [];
 {
-  const queues = chapters.map((c) => (c.featured || []).map((n) => c.photos.find((p) => p.n === n)).filter(Boolean));
-  const extra = chapters.map((c) => c.photos.filter((p) => !(c.featured || []).includes(p.n)));
+  const queues = list.map((c) => (c.featured || []).map((n) => c.photos.find((p) => p.n === n)).filter(Boolean));
+  const extra = list.map((c) => c.photos.filter((p) => !(c.featured || []).includes(p.n)));
   const need = RING.length - 2;
   for (let k = 0; ringItems.length < need && queues.some((q) => q.length); k++) {
     const q = queues[k % queues.length];
@@ -134,16 +174,16 @@ const ringItems = [];
   ringItems.splice(Math.min(15, ringItems.length), 0, 'dark');
 }
 
-const tiles = ringItems.slice(0, RING.length).map((item) => {
+tiles = ringItems.slice(0, RING.length).map((item) => {
   let el;
   if (item === 'red') {
     el = document.createElement('div');
     el.className = 'tile tile-red';
-    el.innerHTML = `<small>${esc(SITE.kicker)}</small><strong>${esc(SITE.slogan)}</strong>`;
+    el.innerHTML = `<small>${esc(cfg.kicker)}</small><strong>${esc(cfg.slogan)}</strong>`;
   } else if (item === 'dark') {
     el = document.createElement('div');
     el.className = 'tile tile-dark';
-    el.innerHTML = `<small>${esc(SITE.darkKicker)}</small><strong>${esc(SITE.darkBig)}</strong><span>${TOTAL} FRAMES<br>${chapters.length} ROLLS</span>`;
+    el.innerHTML = `<small>${esc(cfg.darkKicker)}</small><strong>${esc(cfg.darkBig)}</strong><span>${collectionTotal(collection)} FRAMES<br>${list.length} ${collection==='archive'?'SERIES':'ROLLS'}</span>`;
   } else {
     el = document.createElement('button');
     el.type = 'button';
@@ -156,6 +196,9 @@ const tiles = ringItems.slice(0, RING.length).map((item) => {
   mosaic.appendChild(el);
   return el;
 });
+
+placeTiles();
+}
 
 let rot = 0;
 function placeTiles() {
@@ -199,15 +242,17 @@ home.addEventListener('wheel', (e) => {
 }, { passive: false });
 
 function heroDefault() {
-  heroLine.textContent = SITE.heroLine;
-  heroSub.textContent = chapters.map((c) => c.key).join(' · ');
+  const cfg=homeConfig();
+  heroLine.textContent = cfg.heroLine;
+  heroSub.textContent = state.collection==='archive' ? '2021 · 2022 · 2023 · 2024' : filmChapters.map(c=>c.key).join(' · ');
   heroSub.classList.remove('zh');
   heroHint.textContent = narrow() ? 'TAP A PHOTO' : 'SCROLL TO TRAVEL';
 }
 let heroKey = null, heroTimer = 0;
 function resetHero() {
   heroKey = null;
-  hero.setWord(SITE.hero, null, SITE.accent);
+  const cfg=homeConfig();
+  hero.setWord(cfg.hero, null, cfg.accent);
   heroDefault();
 }
 async function heroShow(p, slot) {
@@ -247,16 +292,19 @@ mosaic.addEventListener('click', (e) => {
   location.hash = `#/ch/${t._photo.chId}`;
 });
 
-function showHome() {
+function showHome(collection='film') {
   state.view = 'home';
   state.chapter = null;
+  state.collection=collection;
+  const cfg=homeConfig();
+  buildHomeTiles(collection);
   home.hidden = false;
   chapterEl.hidden = true;
   mosaic.classList.remove('is-leaving');
-  setAccent(SITE.accent);
+  setAccent(cfg.accent);
   sound.setScene('home');
-  $('[data-nav="album"]').classList.add('is-active');
-  document.title = `Film Journal — ${SITE.logo}`;
+  syncCollectionNav();
+  document.title = `${collection==='archive'?'Photo Archive':'Film Journal'} — ${SITE.logo}`;
   resetHero();
   hero.start();
 }
@@ -286,27 +334,32 @@ syncSwitch();
 function showChapter(ch) {
   state.view = 'chapter';
   state.chapter = ch;
+  state.collection=ch.collection;
+  chapterEl.dataset.collection=ch.collection;
+  syncCollectionNav();
+  $('.ch-back').href=homeHash(ch.collection);
+  const info=$('.ch-info'); info.hidden=!ch.info; if(ch.info)info.href=ch.info;
   home.hidden = true;
   chapterEl.hidden = false;
   hero.stop();
   setAccent(ch.accent);
   sound.setScene(ch.sound);
   $('[data-nav="album"]').classList.remove('is-active');
-  document.title = `${ch.key} ${ch.title} — Film Journal`;
+  document.title = `${ch.key} ${ch.title} — ${ch.collection==='archive'?'Photo Archive':'Film Journal'}`;
 
   $('.ch-num').textContent = `CH.${ch.num} · ${ch.date}`;
   $('.ch-title .en').textContent = ch.key;
   $('.ch-title .zh').textContent = ch.title;
   $('.ch-intro').textContent = ch.intro;
   $('.ch-count').textContent = `${pad2(ch.photos.length)} FRAMES`;
-  const n = chapters.length;
-  const prev = chapters[(ch.idx - 1 + n) % n], next = chapters[(ch.idx + 1) % n];
+  const list=collections[ch.collection], cfg=configs[ch.collection], n=list.length;
+  const prev=list[(ch.idx-1+n)%n],next=list[(ch.idx+1)%n];
   const pv = $('.ch-prev'), nx = $('.ch-next');
   pv.href = `#/ch/${prev.id}`; pv.textContent = `PREV \\ ${prev.key}`;
   nx.href = `#/ch/${next.id}`; nx.textContent = `${next.key} / NEXT`;
-  $('.ch-foot .f1').textContent = SITE.footer;
-  $('.ch-foot .f2').textContent = `${TOTAL} FRAMES · ${chapters.length} ROLLS`;
-  $('.ch-foot .f3').textContent = SITE.year;
+  $('.ch-foot .f1').textContent=cfg.footer;
+  $('.ch-foot .f2').textContent=`${collectionTotal(ch.collection)} FRAMES · ${n} ${ch.collection==='archive'?'SERIES':'ROLLS'}`;
+  $('.ch-foot .f3').textContent=cfg.year;
   syncSwitch();
   buildStrip(ch);
 }
@@ -738,7 +791,7 @@ function parse() {
     const n = parseInt(parts[2], 10);
     return { view: 'chapter', ch: byId[parts[1]], photo: Number.isFinite(n) ? n : null };
   }
-  return { view: 'home' };
+  return { view: 'home', collection: parts[0]==='archive'?'archive':'film' };
 }
 
 async function route() {
@@ -747,8 +800,9 @@ async function route() {
   setMenu(false);
   if (r.view === 'home') {
     closeLightbox();
-    if (prevView !== 'home') {
-      await transition(prevView ? { color: SITE.accent, num: SITE.heroLine, text: SITE.hero } : null, showHome);
+    if (prevView !== 'home' || state.collection!==r.collection) {
+      const cfg=configs[r.collection];
+      await transition(prevView ? { color:cfg.accent,num:cfg.heroLine,text:cfg.hero } : null,()=>showHome(r.collection));
     }
     return;
   }
@@ -780,7 +834,7 @@ window.addEventListener('keydown', (e) => {
     return;
   }
   if (state.view === 'chapter') {
-    if (k === 'Escape') location.hash = '#/';
+    if (k === 'Escape') location.hash = homeHash(state.collection);
     else if (k === 'ArrowRight' || k === 'ArrowLeft') {
       e.preventDefault();
       const max = strip.scrollWidth - strip.clientWidth;
@@ -795,7 +849,7 @@ window.addEventListener('keydown', (e) => {
 
 // ---------- 启动 ----------
 heroDefault();
-matchMedia('(max-width: 860px)').addEventListener('change', () => { if (!heroKey) heroDefault(); });
+matchMedia('(max-width: 860px)').addEventListener('change', () => { if (!heroKey) heroDefault(); syncCollectionNav(); });
 document.fonts.load('800 100px "Archivo"').catch(() => {}).finally(() => {
   routing = routing.then(route).catch(console.error);
 });

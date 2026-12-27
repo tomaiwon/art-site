@@ -374,3 +374,27 @@ button.tile:hover .tile-tag, button.tile:focus-visible .tile-tag { transform: no
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+/* 数码旧作与胶片同页，共用原浏览组件。旧作品使用原有公开图片。 */
+.index-menu{max-height:calc(100dvh - var(--top) - 10px);overflow-y:auto;overscroll-behavior:contain}
+.menu-group{position:sticky;top:0;background:var(--paper-2);padding:12px 20px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;z-index:1;border-top:1px solid var(--line);color:var(--accent-ink)}
+.index-menu .menu-group a{display:block;padding:0;border:0}
+.ch-meta{text-align:right}
+.ch-info{display:inline-block;margin-top:13px;font:600 10px var(--display);letter-spacing:.11em;color:var(--accent-ink);border-bottom:1px solid currentColor}
+.ch-info[hidden]{display:none}
+@media(max-width:860px){
+ .nav-item[data-nav="archive"]{padding-inline:8px}
+ .ch-meta{position:absolute;right:var(--pad);top:6px}
+ .ch-info{margin-top:10px;font-size:9px}
+ #chapter[data-collection="archive"] .ch-head{padding-top:43px}
+ .index-menu a{padding:12px 13px;gap:8px;grid-template-columns:10px 38px minmax(0,1fr) auto}
+ .index-menu .t{font-size:12px}.index-menu .t small{display:block;margin:3px 0 0}
+}
+@media(max-width:400px){.logo{gap:4px;font-size:11px}.logo-tag{font-size:8px;padding:2px 3px 1px}.nav-item{padding-inline:7px;font-size:9px;letter-spacing:.045em}.sound-btn .sound-label{font-size:10px}.bars{gap:1px}.nav-item[data-nav="archive"]{padding-inline:7px}}
+/* 点击任意位置才会解锁声音，因此提示本身不应盖住移动端返回按钮。 */
+.sound-hint{pointer-events:none}
+@media(max-width:860px){
+ #chapter[data-collection="archive"] .strip-track{padding-inline:24px}
+ #chapter[data-collection="archive"] .frame{width:min(calc(100vw - 48px),calc(48vh * var(--ar,1.5)))}
+}
+@media(max-width:860px){#chapter[data-collection="archive"] .card{margin:0}}
