@@ -1,0 +1,12 @@
+@font-face{font-family:EFont;src:url("../fonts/E.ttf")}@font-face{font-family:ZFont;src:url("../fonts/Z.ttf")}@font-face{font-family:NFont;src:url("../fonts/N.ttf")}
+*{box-sizing:border-box;font-synthesis:none}html,body{margin:0;background:#000;color:#ddd;min-height:100%;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+html{scroll-behavior:smooth}#info{scroll-margin-top:80px}#page{min-height:100vh;padding:80px 22px 48px}
+.nav-right{display:flex;gap:22px}
+.info-box{max-width:760px;margin:0 auto}.info-box h1{font-size:28px;font-weight:500;letter-spacing:.3px;color:#ddd;margin:0 0 26px}.info-box h2{font-size:17px;font-weight:500;letter-spacing:.35px;margin:28px 0 17px;color:#eee}
+.info-box p{font-size:12px;line-height:1.7;margin:0 0 20px}.en{font-weight:500;color:#ddd}.zh{font-family:"SimSun","Songti SC",serif;font-weight:700;color:#eee}
+.info-box figure{margin:32px 0 12px}.info-box img{max-width:100%;height:auto;display:block;width:100%}.info-box img.vert{max-width:380px;margin:0 auto}
+.caption,.meta{font-size:12px;color:#999;line-height:1.5;margin-top:10px}.spec{display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;margin:18px 0 30px;border-top:1px solid #333;border-bottom:1px solid #333;padding:12px 0}.spec div{min-width:0;font-size:12px;color:#ddd;line-height:1.65}.spec span{display:block;color:#888;font-size:11px;text-transform:uppercase;letter-spacing:.07em}
+.lang-divider{border:0;border-top:1px solid #333;margin:42px 0 36px}.footer-divider{border:0;border-top:1px solid #333;margin:54px 0 26px}
+a{color:inherit;text-underline-offset:4px}#film{scroll-margin-top:96px;margin:60px 0 0;padding:25px 0 10px;border-top:1px solid #444}.access{border:1px solid #555;padding:27px 24px;margin:18px 0 32px}.access h2{margin-top:0}.request{display:inline-block;color:#eee;border:1px solid #666;padding:12px 18px;font-size:12px;letter-spacing:.06em;text-decoration:none}.request:hover{border-color:#fff}.self-reflection{margin-top:28px}
+@media(max-width:860px){.nav-left,.nav-right{font-size:23px;top:18px}.nav-left{left:18px}.nav-right{right:18px;gap:16px}#page{padding:80px 19px 36px}.info-box h1{font-size:27px}.info-box p{font-size:14px;line-height:1.65}.spec{grid-template-columns:1fr;gap:13px}.info-box img.vert{max-width:min(100%,330px)}.caption{font-size:12px!important}.access{padding:20px 16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
