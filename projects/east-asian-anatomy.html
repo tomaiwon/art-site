@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>East Asian Anatomy Laboratory | Yi Huang</title>
+<link rel="stylesheet" href="practice-archive.css">
+<link rel="canonical" href="https://yihuang.art/projects/east-asian-anatomy.html">
+</head>
+<body>
+<nav aria-label="Project navigation">
+  <div class="nav-left"><a class="pn-d" href="../work.html#practice">BACK</a><a class="pn-m" href="../mobile.html#archive-2024">BACK</a></div>
+  <div class="nav-right"><button id="toggleBtn" type="button" aria-controls="info-section" aria-expanded="false">INFO</button></div>
+</nav>
+<main>
+<section id="cover-section" aria-labelledby="project-title">
+  <div class="cover">
+    <h1 id="project-title">East Asian Anatomy<br>Laboratory</h1>
+    <h2 lang="zh-CN">东亚解剖室</h2>
+    <img class="cover-image" src="east-asian-anatomy-assets/01-game.jpg" alt="Game interface and 3D models in a virtual space">
+    <div class="cover-caption"><span>2024.04 / Practice Archive</span><a href="mailto:yihuangart09@gmail.com?subject=Viewing%20Request%20/%20%E8%A7%82%E7%9C%8B%E7%94%B3%E8%AF%B7%20%E2%80%94%20East%20Asian%20Anatomy%20Laboratory%20%E4%B8%9C%E4%BA%9A%E8%A7%A3%E5%89%96%E5%AE%A4">REQUEST ACCESS / 申请观看</a></div>
+  </div>
+</section>
+<section id="info-section" aria-labelledby="about-title" hidden>
+  <div class="info-box">
+    <h1 id="about-title">ABOUT</h1>
+    <p class="en">East Asian Anatomy Laboratory<br>2024.04</p>
+    <p class="en">East Asian Anatomy Laboratory seeks to make the collective anxiety of young people in East Asia observable through an interactive virtual environment. Wearing a device that receives brainwave data, players encounter objects and moving images concerning society, history and faith in an asset plaza and an East Asian community, and answer questions. Data transmitted through Arduino and Bluetooth affect the fall of objects and the rise of buildings, ultimately producing a report on participants’ choices and data. The project explores the relation between personal anxiety and a collective cultural condition.</p>
+    <img class="work-image" src="east-asian-anatomy-assets/02-hardware.jpg" alt="Arduino, electrodes and physical-computing tests" loading="lazy">
+    <p class="en caption">Format: Interactive game, video documentation<br>Video: 1920 × 952, 2:55</p>
+    <hr class="lang-divider">
+    <p class="zh">东亚解剖室<br>2024.04</p>
+    <p class="zh">东亚解剖室试图将东亚年轻人的集体性焦虑转化为可以交互、观察的虚拟空间。玩家戴上采集脑电数据的装置，在资产广场与东亚社区中接触关于社会、历史、信仰的物件与影像，并回答问题。脑电数据通过蓝牙与 Arduino 传入游戏，影响物件坠落、建筑上升等场景变化，最终形成一份关于选择与数据的报告。作品借虚拟空间中可视化的变化，探查个人焦虑与集体性文化处境之间的关联。</p>
+    <img class="work-image" src="east-asian-anatomy-assets/01-game.jpg" alt="游戏界面与虚拟空间" loading="lazy">
+    <p class="zh caption">形式：交互游戏、影像记录</p>
+    <img class="work-image" src="east-asian-anatomy-assets/03-environment.jpg" alt="虚拟环境画面" loading="lazy">
+    <p class="zh caption">原片静帧</p>
+    <div class="access">
+      <p class="en">The full video is not publicly available. Please email to request viewing access.</p>
+      <p class="zh">完整影片不公开播放。如需观看，请邮件申请，获得授权后方可访问。</p>
+      <a href="mailto:yihuangart09@gmail.com?subject=Viewing%20Request%20/%20%E8%A7%82%E7%9C%8B%E7%94%B3%E8%AF%B7%20%E2%80%94%20East%20Asian%20Anatomy%20Laboratory%20%E4%B8%9C%E4%BA%9A%E8%A7%A3%E5%89%96%E5%AE%A4">REQUEST ACCESS / 申请观看</a><p class="access-email">yihuangart09@gmail.com</p>
+    </div>
+    <hr class="footer-divider">
+    <p style="color:#888">© 2026 All Rights Reserved.</p>
+  </div>
+</section>
+</main>
+<script>
+const cover=document.getElementById("cover-section"),info=document.getElementById("info-section"),toggle=document.getElementById("toggleBtn");
+toggle.addEventListener("click",()=>{const opening=info.hidden;cover.hidden=opening;info.hidden=!opening;toggle.textContent=opening?"COVER":"INFO";toggle.setAttribute("aria-expanded",String(opening));window.scrollTo(0,0)});
+</script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+
+/* Portfolio archive, for researchers and viewers; preserve the existing black project-page system. No film file, embedded player, password or private link. */
+@font-face{font-family:EFont;src:url("../fonts/E.ttf") format("truetype");font-display:swap}
+@font-face{font-family:ZFont;src:url("../fonts/Z.ttf") format("truetype");font-display:swap}
+@font-face{font-family:NFont;src:url("../fonts/N.ttf") format("truetype");font-display:swap}
+*{box-sizing:border-box;font-synthesis:none}
+html,body{margin:0;background:#000;color:#ddd;width:100%;height:100%;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.nav-left,.nav-right{position:fixed;top:22px;z-index:1000;font-family:"ZFont","EFont",sans-serif;font-size:28px;letter-spacing:2.5px;opacity:.6;transition:opacity .2s}
+.nav-left{left:30px}.nav-right{right:30px}.nav-left:hover,.nav-right:hover,.nav-left:focus-within,.nav-right:focus-within{opacity:1}
+.nav-left a,.nav-right button{color:#fff;background:none;border:0;padding:0;text-decoration:none;cursor:pointer;font:inherit;letter-spacing:inherit}
+.nav-left a:hover,.nav-right button:hover{text-decoration:underline;text-underline-offset:5px}
+.nav-left a:focus-visible,.nav-right button:focus-visible{outline:2px solid #fff;outline-offset:6px}
+@media(min-width:861px){.pn-m{display:none}}@media(max-width:860px){.pn-d{display:none}}
+#cover-section{min-height:100dvh;display:grid;place-items:center;padding:96px 22px 54px}
+.cover{width:min(100%,1020px);margin:auto}
+.cover h1{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:500;letter-spacing:-.035em;font-size:clamp(29px,5.4vw,67px);line-height:1.03;margin:0 0 18px;max-width:830px}
+.cover h2{font-family:ZFont,"SimSun",serif;font-weight:400;letter-spacing:.08em;font-size:clamp(20px,3vw,34px);margin:0 0 26px}
+.cover-image{width:100%;height:auto;display:block}
+.cover-caption{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;border-bottom:1px solid #333;padding:14px 0;color:#aaa;font-size:12px;line-height:1.5}
+a{color:inherit;text-underline-offset:4px}a:focus-visible{outline:2px solid #fff;outline-offset:5px}
+#info-section{padding:80px 22px}
+[hidden]{display:none!important}
+.info-box{max-width:760px;margin:0 auto}
+.info-box h1{font-size:28px;font-weight:500;letter-spacing:.3px;margin-bottom:26px;color:#ddd}
+.info-box p{font-size:12px;line-height:1.5;margin-bottom:22px}
+.en{font-weight:500;color:#ddd}.zh{font-family:"SimSun","宋体",serif;font-weight:700;color:#eee}
+.work-image{width:100%;margin:34px 0 14px;display:block;height:auto}
+.caption{font-size:12px!important;color:#888;line-height:1.55;margin-top:0;margin-bottom:26px}
+.lang-divider{border:0;border-top:1px solid #333;margin:42px 0 36px}
+.footer-divider{border:0;border-top:1px solid #333;margin:54px 0 28px}
+.access{margin-top:32px;padding:20px 0 4px;border-top:1px solid #333}
+.access a{display:inline-block;font-size:12px;letter-spacing:.06em;margin-bottom:18px}
+@media(max-width:860px){.nav-left,.nav-right{font-size:23px;top:18px}.nav-left{left:18px}.nav-right{right:18px}.cover-caption{flex-direction:column;gap:10px}.cover h2{margin-bottom:20px}}
+
+.cover-image.portrait{max-height:65vh;width:auto;max-width:100%;margin:0 auto}
+.cover h1{overflow-wrap:anywhere}
+.work-image.portrait{max-height:78vh;max-width:100%;width:auto;margin-left:auto;margin-right:auto}
+
+.info-box h1{margin:0 0 26px}.info-box p{margin-top:0}.archive-credit{color:#aaa!important;font-size:12px}.access-email{overflow-wrap:anywhere}
