@@ -6,7 +6,7 @@
 // ============================================================
 import { SITE, STYLES, CHAPTERS } from './content.js';
 import { PHOTOS } from './photos.gen.js';
-import { ARCHIVE_CHAPTERS } from './archive-content.js?v=20261227-album4';
+import { ARCHIVE_CHAPTERS } from './archive-content.js?v=20261228-album5';
 import { sound } from './sound.js';
 import { ParticleWord } from './particles.js';
 import {
@@ -28,7 +28,7 @@ const store = {
 // ---------- 数据 ----------
 const ARCHIVE_SITE = {
   ...SITE, logoTag: 'PHOTO', year: '2020–24', hero: 'PHOTO',
-  heroLine: 'PRACTICE / 21 CHAPTERS / 2020–2024', kicker: 'ARCHIVE / 20–24',
+  heroLine: 'PRACTICE / 19 CHAPTERS / 2020–2024', kicker: 'ARCHIVE / 20–24',
   slogan: 'PLACES, KEPT IN LIGHT', darkKicker: '数码摄影档案', darkBig: '旧作',
   footer: 'A PHOTO ARCHIVE', accent: '#916C48',
 };
@@ -791,7 +791,7 @@ function parse() {
     const n = parseInt(parts[2], 10);
     return { view: 'chapter', ch: byId[parts[1]], photo: Number.isFinite(n) ? n : null };
   }
-  return { view: 'home', collection: parts[0]==='archive'?'archive':'film' };
+  return { view: 'home', collection: parts[0]==='archive'||(parts[0]==='ch'&&['xiangjiang-bank','dongfang-xingyuan'].includes(parts[1]))?'archive':'film' };
 }
 
 async function route() {
