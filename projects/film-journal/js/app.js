@@ -6,7 +6,7 @@
 // ============================================================
 import { SITE, STYLES, CHAPTERS } from './content.js';
 import { PHOTOS } from './photos.gen.js';
-import { ARCHIVE_CHAPTERS } from './archive-content.js?v=20261228-album5';
+import { ARCHIVE_CHAPTERS } from './archive-content.js?v=20261228-album6';
 import { sound } from './sound.js';
 import { ParticleWord } from './particles.js';
 import {
